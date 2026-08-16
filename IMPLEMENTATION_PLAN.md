@@ -1,0 +1,600 @@
+# Swiss Journey — Implementation Plan
+
+## Project status
+
+- **Status:** Ready for production implementation
+- **Current milestone:** Project bootstrap + Overview fidelity proof
+- **Deployment target:** GitHub Pages / static hosting
+- **Application type:** Single-page, read-only travel microsite
+- **Previous vanilla/self-contained HTML implementation:** Rejected as the production architecture
+
+The earlier static HTML experiments are intentionally not part of this implementation baseline. Their product lessons remain useful, but their architecture and simplified visual treatment must not anchor the new build.
+
+---
+
+# 1. Locked product decisions
+
+## Master page structure
+
+1. Overview
+2. Route
+3. Zürich
+4. Stoos
+5. Interlaken–Jungfrau Region
+
+## Product direction
+
+- one master scrolling page
+- read-only family presentation
+- premium travel microsite / app feel
+- unified global shell and design system
+- one shared Swiss Rail Chapter strip across all geographic sections
+- Zürich, Stoos, and Jungfrau keep distinct compositions and personalities
+- concrete attraction / food / transport content only
+- uncertain timing clearly marked as `Not finalized yet`
+- no fake editing or planning tools
+
+## Explicitly out of scope
+
+- user editing
+- saved-trip state
+- editable notes
+- Customize controls
+- drag/drop itinerary building
+- live embedded route APIs
+- backend services
+- CMS
+- authentication
+
+---
+
+# 2. Source hierarchy
+
+## Trip truth
+`source/switzerland_trip_master_plan_2026.md`
+
+Controls factual travel content and decisions.
+
+## Visual truth
+- `ui/00_overview_approved.png`
+- `ui/01_zurich_approved.png`
+- `ui/02_stoos_approved.png`
+- `ui/03_interlaken_jungfrau_approved.png`
+
+Controls visual direction.
+
+## Product / engineering rules
+`prompt.md`
+
+Controls the implementation constraints and known corrections to the mock content.
+
+---
+
+# 3. Architecture decision
+
+## Final choice
+
+**React + TypeScript + Vite static SPA-style site with anchor navigation.**
+
+### Supporting stack
+
+- CSS Modules for component-local styling
+- global CSS for tokens / typography / themes / resets
+- custom SVG React components for map / route artwork
+- local optimized imagery
+- Playwright screenshot workflow
+- GitHub Actions deployment to GitHub Pages
+
+## Why this architecture
+
+The project does not need server-side rendering, routing, a backend, or application-heavy state. It does need a strong component model, fast visual iteration, a proper asset pipeline, and maintainable high-fidelity CSS/SVG work.
+
+React + Vite gives us those benefits while still producing a simple static `dist/` deployment.
+
+## Why not the previous self-contained HTML approach
+
+The previous approach optimized for minimum setup and one-file deployment. That created avoidable friction for:
+
+- reusable components
+- visual iteration
+- asset management
+- per-section styling
+- responsive tuning
+- theme architecture
+- screenshot testing
+- long-term maintainability
+
+The browser still renders HTML/CSS/SVG, so plain HTML was technically capable of matching the mock. The problem was the development architecture, not HTML as a platform.
+
+## Why not Angular
+
+Angular would work, but the project does not need its larger application architecture. React is lighter for this highly visual, mostly read-only experience.
+
+## Why not Next.js
+
+No SSR, API routes, server actions, or dynamic server rendering are required. Vite produces the static output we need with less complexity.
+
+## Why not a heavy component library
+
+The approved UI has a bespoke visual language. A generic design system would add styling constraints and increase the risk of drifting toward an enterprise-dashboard look.
+
+---
+
+# 4. Component architecture
+
+## Application shell
+
+- `App`
+- `Header`
+- `ThemeToggle`
+- optional `SectionNav`
+
+## Shared UI primitives
+
+- `SwissRailStrip`
+- `AttractionCard`
+- `QuickFact`
+- `StatusBadge`
+- `ExternalLink`
+- small icon wrapper / icon primitives if useful
+
+## Major sections
+
+- `TripOverview`
+- `TripRoute`
+- `ZurichSection`
+- `StoosSection`
+- `JungfrauSection`
+
+Keep these section compositions separate rather than forcing them into a generic destination template.
+
+## Custom graphics
+
+- `WorldRouteGraphic`
+- `SwitzerlandInsetGraphic`
+- `RailRouteGraphic` where needed
+
+Use SVG for diagrams where fidelity depends on exact geometry.
+
+---
+
+# 5. Data architecture
+
+Create typed local data modules rather than hard-coding itinerary facts throughout JSX.
+
+Suggested modules:
+
+- `data/trip.ts`
+- `data/zurich.ts`
+- `data/stoos.ts`
+- `data/jungfrau.ts`
+
+Model only what the UI needs. Do not create a generic CMS schema.
+
+Useful types may include:
+
+- route stop
+- route leg
+- quick fact
+- attraction
+- plan item
+- status / certainty level
+- external link
+
+The Markdown master plan remains the editorial source of truth.
+
+---
+
+# 6. Styling strategy
+
+## Global files
+
+- `tokens.css`
+- `global.css`
+- `typography.css`
+- `themes.css`
+
+## Tokens should cover
+
+- type scale
+- content width
+- spacing scale
+- surface colors
+- text colors
+- border colors
+- radii
+- shadows
+- flight blue family
+- rail green family
+- Zürich accent family
+- Stoos accent family
+- Jungfrau accent family
+- transition timing
+- focus ring
+
+## Component styling
+
+Use CSS Modules for section/component-specific layout.
+
+Do not build an overly abstract utility framework.
+
+## Theme strategy
+
+- Light / Dark class or `data-theme` at the document root
+- persist explicit user choice in `localStorage`
+- default to system preference when no saved choice exists
+- theme text/surfaces/borders/graphics deliberately
+- use image overlays where necessary rather than blindly dimming every photo
+
+---
+
+# 7. Asset strategy
+
+## Approved references
+
+Keep the four approved PNGs in `ui/` for comparison only. Do not ship them as page screenshots.
+
+## Photography
+
+Create a curated local asset pipeline for:
+
+### Zürich
+- city / lake hero
+- Old Town
+- Lake Zürich / Seefeld
+- Bahnhofstrasse
+- Zürich food
+
+### Stoos
+- sunrise / mountain hero
+- Stooshorn
+- Fronalpstock
+- Stoosbahn
+- chairlift
+
+### Jungfrau
+- large alpine / rail hero
+- Jungfraujoch
+- Lauterbrunnen
+- Mürren
+- Grindelwald First
+- Lake Brienz / Iseltwald
+- Schynige Platte
+
+For each important image, record:
+- source / license status if applicable
+- intended card / hero
+- focal point
+- desktop crop
+- mobile crop
+- alt text
+
+Prefer local optimized WebP/AVIF outputs for production.
+
+## Custom SVG assets
+
+The following should be treated as bespoke graphics rather than ordinary card CSS:
+
+1. Overview pale world / Europe geography
+2. outbound / return curved flight paths
+3. location pins / directional plane treatment
+4. Switzerland circular inset
+5. Swiss rail route inside the inset
+6. any decorative route micro-map whose fidelity depends on geometry
+
+SVG may be authored as `.svg` assets or React SVG components depending on responsiveness and theming needs.
+
+---
+
+# 8. Responsive strategy
+
+## Desktop
+
+Use the approved mocks as the primary composition references.
+
+Reference dimensions:
+- Overview: 1120 × 870
+- area pages: 1122 × 1402
+
+Do not literally fix the app to those dimensions. Use them to judge proportions and hierarchy.
+
+## Tablet
+
+- reduce multi-column density
+- preserve hero impact
+- allow route graphics to simplify without losing meaning
+- keep rail strip readable
+
+## Mobile
+
+- stack hero content intentionally
+- use 1-column or selective 2-column card grids
+- convert route bands to vertical / scrollable forms where needed
+- avoid tiny map labels
+- preserve comfortable touch targets
+- keep narrative order obvious
+
+Mobile is a redesign pass, not a scaled desktop screenshot.
+
+---
+
+# 9. Accessibility strategy
+
+- semantic page landmarks
+- heading hierarchy
+- meaningful image alt text
+- keyboard focus visibility
+- accessible theme contrast
+- no color-only meaning
+- correct button/link semantics
+- reduced-motion support
+- internal anchor focus behavior
+
+No accessibility feature should visually force the page into a generic component-library style.
+
+---
+
+# 10. Visual acceptance workflow
+
+This is a core engineering workflow, not optional QA.
+
+For every major section:
+
+1. implement
+2. render at a reference-like viewport
+3. capture with Playwright
+4. compare with the approved mock
+5. inspect:
+   - overall silhouette
+   - spacing rhythm
+   - type scale
+   - hero crop
+   - card proportions
+   - borders
+   - shadows
+   - icon sizing
+   - SVG geometry
+   - information density
+6. adjust
+7. repeat
+8. record deviations that are intentional
+9. only then move forward
+
+## Review order
+
+1. Overview
+2. Route
+3. Zürich
+4. Stoos
+5. Interlaken–Jungfrau Region
+6. mobile pass
+7. dark-theme pass
+
+## Acceptance principle
+
+The test is not only whether the correct information exists.
+
+The first-glance question is:
+> Does this feel like the approved mock?
+
+---
+
+# 11. Testing strategy
+
+## Minimum
+
+- `npm run build`
+- TypeScript compile / Vite build
+- Playwright smoke test for page load
+- key internal anchor navigation
+- theme toggle persistence
+- external-link attributes
+- screenshot tests for key sections / viewports
+
+## Suggested visual baselines
+
+- desktop reference-width screenshot per major section
+- 390px mobile screenshot per major section
+- selected dark-theme screenshots
+
+Do not overbuild unit tests for static presentation logic.
+
+---
+
+# 12. Deployment strategy
+
+Use GitHub Actions to:
+
+1. checkout repository
+2. set up Node
+3. install dependencies with `npm ci`
+4. run build
+5. optionally run smoke tests
+6. publish `dist/` to GitHub Pages
+
+Configure Vite `base` for the repository subpath.
+
+No runtime server is required.
+
+---
+
+# 13. Implementation phases
+
+## Phase 0 — Repository bootstrap
+
+- [ ] initialize Git repository
+- [ ] initialize Vite React + TypeScript app
+- [ ] install minimum dependencies
+- [ ] add GitHub Pages-safe Vite config
+- [ ] create target folder structure
+- [ ] place source / UI reference files
+- [ ] establish lint / formatting only if they stay lightweight
+- [ ] confirm clean `npm run build`
+
+### Exit criteria
+A minimal static React app builds successfully and the source/reference files are organized correctly.
+
+---
+
+## Phase 1 — Design foundation + Overview fidelity proof
+
+- [ ] create global tokens
+- [ ] create typography foundation
+- [ ] create Light / Dark theme mechanism
+- [ ] create minimal header shell
+- [ ] create Overview layout
+- [ ] create world / Europe route graphic
+- [ ] create Switzerland inset graphic
+- [ ] create overview leg summary strip
+- [ ] capture desktop screenshot
+- [ ] compare to `00_overview_approved.png`
+- [ ] iterate until visually convincing
+
+### Exit criteria
+The Overview proves that the architecture, CSS, SVG, and asset strategy can reach the approved level of polish.
+
+**Do not proceed to Route until this milestone is reviewed.**
+
+---
+
+## Phase 2 — Route
+
+- [ ] outbound flight band
+- [ ] Swiss Rail Chapter band
+- [ ] return flight band
+- [ ] internal anchors
+- [ ] Google Maps links
+- [ ] directionally correct flight icons
+- [ ] desktop comparison
+- [ ] responsive pass
+
+---
+
+## Phase 3 — Zürich
+
+- [ ] Zürich hero
+- [ ] quick facts
+- [ ] shared rail strip
+- [ ] concrete attraction cards
+- [ ] read-only 2-day sample plan
+- [ ] `Not finalized yet` treatment
+- [ ] desktop comparison
+- [ ] responsive pass
+
+---
+
+## Phase 4 — Stoos
+
+- [ ] sunrise hero
+- [ ] quick facts
+- [ ] shared rail strip
+- [ ] concrete attraction cards
+- [ ] split-group / read-only day plan
+- [ ] timing-window language
+- [ ] desktop comparison
+- [ ] responsive pass
+
+---
+
+## Phase 5 — Interlaken–Jungfrau Region
+
+- [ ] dramatic alpine hero
+- [ ] quick facts
+- [ ] shared rail strip
+- [ ] concrete highlights
+- [ ] weather-flex strategy
+- [ ] pass / rail-experience summary where appropriate
+- [ ] desktop comparison
+- [ ] responsive pass
+
+---
+
+## Phase 6 — Whole-page integration
+
+- [ ] section transitions
+- [ ] sticky navigation behavior
+- [ ] scroll-margin / anchor behavior
+- [ ] consistent spacing between chapters
+- [ ] lazy loading
+- [ ] accessibility review
+- [ ] performance review
+
+---
+
+## Phase 7 — Dark theme
+
+- [ ] review every surface
+- [ ] image-overlay adjustments
+- [ ] SVG colors
+- [ ] link/focus contrast
+- [ ] screenshot baselines
+
+---
+
+## Phase 8 — Deployment
+
+- [ ] production build
+- [ ] GitHub Actions workflow
+- [ ] Pages configuration
+- [ ] test repository subpath
+- [ ] final external-link check
+- [ ] final mobile check
+
+---
+
+# 14. Current progress
+
+## Completed before handoff
+
+- [x] master travel-plan source prepared
+- [x] approved visual references prepared
+- [x] page order locked
+- [x] read-only content direction locked
+- [x] concrete attraction-content rule locked
+- [x] unified rail-strip rule locked
+- [x] React + TypeScript + Vite production architecture selected
+- [x] static GitHub Pages deployment selected
+- [x] custom SVG / asset-pipeline requirement identified
+- [x] Playwright visual-comparison workflow selected
+
+## Not carried forward
+
+The following old assumptions are deliberately removed:
+
+- single self-contained production HTML file
+- embedded all-in-one CSS/JS architecture
+- `no framework` as a project requirement
+- `no build tooling` as a project requirement
+- first HTML build as the active implementation baseline
+- simplified route artwork as an acceptable production endpoint
+
+---
+
+# 15. Problems / decisions log
+
+## Decision: static site remains correct
+
+Changing to React does **not** require a backend. Vite still produces static assets for GitHub Pages.
+
+## Decision: visual fidelity requires a stronger development loop
+
+The mock quality depends on iterative CSS/SVG/image work. The project therefore prioritizes screenshot comparison and a persistent local dev environment over minimum-file-count simplicity.
+
+## Decision: reuse primitives, not entire destinations
+
+The rail strip and small UI primitives should be reusable. Zürich, Stoos, and Jungfrau should remain separate compositions to protect their distinct visual identities.
+
+---
+
+# 16. Next steps
+
+1. Open the handoff package in VS Code.
+2. Read `README_HANDOFF.md`.
+3. Initialize the React + TypeScript + Vite app in the project root.
+4. Create the target folder structure without deleting `source/`, `ui/`, `prompt.md`, or this plan.
+5. Confirm `npm run build` works.
+6. Start **Phase 1 only**.
+7. Implement Overview.
+8. Produce the first screenshot comparison.
+9. Update this file with actual progress / issues / decisions.
+10. Review Overview before continuing to Route.
