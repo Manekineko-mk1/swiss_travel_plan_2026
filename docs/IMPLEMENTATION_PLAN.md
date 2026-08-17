@@ -537,9 +537,10 @@ The Overview proves that the architecture, CSS, SVG, and asset strategy can reac
 
 ## Phase 8 — Deployment
 
-- [ ] production build
-- [ ] GitHub Actions workflow
-- [ ] Pages configuration
+- [x] production build currently passes
+- [x] GitHub Actions build/deploy workflow
+- [x] Vite Pages base path for the repository subpath
+- [ ] enable GitHub Pages with **GitHub Actions** as the source in repository settings
 - [ ] test repository subpath
 - [ ] final external-link check
 - [ ] final mobile check

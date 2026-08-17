@@ -169,9 +169,10 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 
 ## Phase 8 — Deployment ⏭️
 
-- ⬜ Production build
-- ⬜ GitHub Actions workflow
-- ⬜ Pages configuration (Vite `base` for repo subpath)
+- ✅ Production build currently passes
+- ✅ GitHub Actions workflow (`.github/workflows/deploy-pages.yml`)
+- ✅ Vite `base` configured for `/swiss_travel_plan_2026/`
+- ⬜ Enable Pages with **GitHub Actions** as the publishing source in repository settings
 - ⬜ Test repository subpath
 - ⬜ Final external-link check
 - ⬜ Final mobile check
