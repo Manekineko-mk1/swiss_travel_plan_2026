@@ -83,6 +83,8 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 
 **Exit criteria:** Overview proves the architecture/CSS/SVG/asset strategy can reach the approved level of polish. **Met and approved August 16, 2026.**
 
+**Post-approval polish:** ✅ Completed the measured map-atmosphere, inset-elevation, typography, route, marker, surface, mobile-crop, and dark-theme tightening pass from `docs/overview_page_tighten_refactor.md`.
+
 ---
 
 ## Phase 2 — Route ⏭️

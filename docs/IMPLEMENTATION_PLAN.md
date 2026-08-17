@@ -617,6 +617,23 @@ The in-app browser runtime was unavailable during implementation. The repository
 
 The Overview implementation and its final visual refinements were approved on August 16, 2026. The Phase 1 review gate is closed. Route remains intentionally unimplemented and is the next milestone.
 
+## Post-approval Overview tightening pass
+
+Applied the measured polish plan in `docs/overview_page_tighten_refactor.md` without changing architecture or itinerary content:
+
+- rebalanced the clipped North American and European projections to better match the approved map crop;
+- softened land, coastline, border, route, marker, and card contrast;
+- added understated local SVG relief noise and contour texture to the world map;
+- introduced directional terrain variation inside the Switzerland inset;
+- softened the inset ring and made its shadow more diffuse;
+- refined the custom Swiss Journey mountain mark;
+- tightened heading, subtitle, summary typography, icon sizing, separators, and internal spacing;
+- corrected the mobile world-map crop so Montréal, London, and Zürich remain visible;
+- independently tuned the dark inset highlight rather than inheriting the light treatment;
+- refreshed desktop, mobile, and dark Playwright captures.
+
+Accepted deviations remain the user-requested removal of the sustainability strip and the use of a stylized local SVG relief treatment instead of a downloaded raster hillshade.
+
 ---
 
 # 16. Next steps

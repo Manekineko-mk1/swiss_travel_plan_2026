@@ -21,6 +21,16 @@ export function SwitzerlandInset() {
             <path d="M-10 23 Q10 8 24 20 T55 17" fill="none" stroke="var(--map-border)" strokeWidth=".8" opacity=".20" />
             <path d="M-12 29 Q8 16 27 26 T58 24" fill="none" stroke="white" strokeWidth="1" opacity=".24" />
           </pattern>
+          <linearGradient id="swiss-land-gradient" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stopColor="var(--swiss-inset-land)" />
+            <stop offset=".55" stopColor="color-mix(in srgb, var(--swiss-inset-land) 88%, #d9e8d5)" />
+            <stop offset="1" stopColor="color-mix(in srgb, var(--swiss-inset-land) 62%, #eef0ea)" />
+          </linearGradient>
+          <radialGradient id="swiss-alpine-wash" cx="76%" cy="82%" r="62%">
+            <stop offset="0" stopColor="var(--swiss-alpine-highlight)" stopOpacity=".62" />
+            <stop offset=".44" stopColor="#dfe6dc" stopOpacity=".28" />
+            <stop offset="1" stopColor="#dfe6dc" stopOpacity="0" />
+          </radialGradient>
           <marker id="arrow-green" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto">
             <path d="M 0 0 L 10 5 L 0 10 z" fill="var(--rail-green)" />
           </marker>
@@ -28,8 +38,9 @@ export function SwitzerlandInset() {
         <g clipPath="url(#swiss-circle)">
           <rect width="330" height="300" fill="var(--swiss-inset-neighbor)" />
           <path d={path(neighbors) ?? ''} className={styles.neighbors} />
-          <path d={path(switzerland) ?? ''} className={styles.switzerland} />
+          <path d={path(switzerland) ?? ''} className={styles.switzerland} fill="url(#swiss-land-gradient)" />
           <rect width="330" height="300" fill="url(#swiss-contours)" />
+          <rect width="330" height="300" fill="url(#swiss-alpine-wash)" />
           <path className={styles.railMain} d="M170 48 C163 82 135 102 137 128 C139 163 153 178 155 218" />
           <path className={styles.railReturn} d="M184 54 C250 82 252 170 174 208" markerEnd="url(#arrow-green)" />
 

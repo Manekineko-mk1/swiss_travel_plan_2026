@@ -36,6 +36,7 @@
     --swiss-inset-neighbor: #232d27;
     --swiss-inset-border: #1c2634;
     --swiss-inset-ring: rgba(0, 0, 0, 0.4);
+    --swiss-alpine-highlight: #536458;
 
     --greener-strip-bg: #16261c;
     --greener-strip-text: #a9d3b6;
@@ -80,6 +81,7 @@
   --swiss-inset-neighbor: #232d27;
   --swiss-inset-border: #1c2634;
   --swiss-inset-ring: rgba(0, 0, 0, 0.4);
+  --swiss-alpine-highlight: #536458;
 
   --greener-strip-bg: #16261c;
   --greener-strip-text: #a9d3b6;

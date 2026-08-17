@@ -6,7 +6,7 @@
   padding: 0 2px;
 }
 
-.brand { display: flex; align-items: center; gap: 13px; }
+.brand { display: flex; align-items: center; gap: 16px; }
 .logo { filter: drop-shadow(0 5px 9px rgb(47 111 234 / 22%)); }
 .wordmark { font-family: var(--font-display); font-size: 1.42rem; font-weight: 600; line-height: 1.05; color: var(--text-primary); }
 .tagline { margin-top: 5px; color: var(--text-secondary); font-size: .72rem; letter-spacing: .015em; }

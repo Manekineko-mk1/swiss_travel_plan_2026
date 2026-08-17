@@ -1,18 +1,18 @@
-.section { position: relative; min-height: 422px; border: 1px solid var(--surface-border-strong); border-radius: var(--radius-card); background: var(--surface); box-shadow: var(--shadow-soft); overflow: hidden; }
+.section { position: relative; min-height: 437px; border: 1px solid color-mix(in srgb, var(--surface-border-strong) 84%, transparent); border-radius: var(--radius-card); background: var(--surface); box-shadow: var(--shadow-soft); overflow: hidden; }
 .heading { position: absolute; z-index: 4; top: 18px; left: 31px; }
-.heading h1 { font-size: 1.72rem; letter-spacing: -.025em; }
-.heading p { margin: 4px 0 0; color: var(--text-secondary); font-size: .8rem; }
-.illustration { height: 301px; position: relative; overflow: hidden; }
-.inset { position: absolute; z-index: 3; width: 322px; right: 38px; top: 4px; }
-.summaryPanel { position: relative; z-index: 5; margin: -5px 20px 10px; padding: 11px 13px 9px; border: 1px solid var(--surface-border); border-radius: var(--radius-card); background: color-mix(in srgb, var(--surface) 94%, transparent); box-shadow: 0 4px 15px rgb(30 45 68 / 4%); }
+.heading h1 { font-size: 1.74rem; letter-spacing: -.032em; font-weight: 600; }
+.heading p { margin: 3px 0 0; color: color-mix(in srgb, var(--text-secondary) 92%, var(--text-primary)); font-size: .79rem; }
+.illustration { height: 316px; position: relative; overflow: hidden; }
+.inset { position: absolute; z-index: 3; width: 320px; right: 40px; top: 11px; }
+.summaryPanel { position: relative; z-index: 5; margin: -5px 20px 10px; padding: 12px 13px 10px; border: 1px solid color-mix(in srgb, var(--surface-border) 78%, transparent); border-radius: var(--radius-card); background: color-mix(in srgb, var(--surface) 96%, transparent); box-shadow: 0 7px 20px rgb(30 45 68 / 3.5%); }
 .legGrid { display: grid; grid-template-columns: 1fr 1.12fr 1fr; }
-.leg { --leg-accent: var(--flight-blue); --leg-soft: var(--flight-blue-soft-bg); display: grid; grid-template-columns: 38px 1fr; gap: 10px; min-height: 94px; padding: 1px 14px 3px 0; }
+.leg { --leg-accent: var(--flight-blue); --leg-soft: var(--flight-blue-soft-bg); display: grid; grid-template-columns: 40px 1fr; gap: 10px; min-height: 94px; padding: 1px 15px 3px 0; }
 .leg + .leg { border-left: 1px dashed var(--surface-border-strong); padding-left: 14px; }
 .leg.rail { --leg-accent: var(--rail-green); --leg-soft: var(--rail-green-soft-bg); }
-.iconBadge { width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; color: var(--leg-accent); background: var(--leg-soft); border: 1px solid color-mix(in srgb, var(--leg-accent) 20%, transparent); }
+.iconBadge { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; color: var(--leg-accent); background: color-mix(in srgb, var(--leg-soft) 82%, var(--surface)); border: 1px solid color-mix(in srgb, var(--leg-accent) 17%, transparent); }
 .legCopy { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; font-size: .62rem; line-height: 1.45; color: var(--text-secondary); }
-.eyebrow { display: inline-block; padding: 1px 5px; margin-bottom: 4px; border: 1px solid color-mix(in srgb, var(--leg-accent) 45%, transparent); border-radius: 5px; color: var(--leg-accent); font-size: .54rem; font-weight: 600; line-height: 1.25; text-transform: uppercase; letter-spacing: .025em; white-space: nowrap; }
-.legCopy strong { color: var(--text-primary); font-size: .65rem; line-height: 1.55; font-weight: 600; }
+.eyebrow { display: inline-block; padding: 1px 5px; margin-bottom: 4px; border: 1px solid color-mix(in srgb, var(--leg-accent) 38%, transparent); border-radius: 5px; color: var(--leg-accent); font-size: .54rem; font-weight: 600; line-height: 1.3; text-transform: uppercase; letter-spacing: .025em; white-space: nowrap; }
+.legCopy strong { color: var(--text-primary); font-size: .67rem; line-height: 1.52; font-weight: 600; }
 .duration { display: inline-flex; align-items: center; gap: 4px; margin-top: auto; padding-top: 5px; }
 
 @media (max-width: 820px) {
@@ -28,7 +28,7 @@
   .heading { left: 18px; top: 16px; }
   .heading h1 { font-size: 1.38rem; }
   .illustration { height: 450px; background: linear-gradient(var(--map-ocean-start), var(--map-ocean-end)); }
-  .illustration > svg { width: 700px; height: 204px; max-width: none; transform: translateX(-40px); }
+  .illustration > svg { width: 650px; height: 190px; max-width: none; transform: translateX(-42px); }
   .inset { width: 244px; top: 177px; }
   .summaryPanel { margin: -2px 10px 10px; }
 }

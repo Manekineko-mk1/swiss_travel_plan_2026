@@ -1,7 +1,7 @@
-.frame { width: 100%; aspect-ratio: 330 / 300; border-radius: 50%; background: var(--surface); border: 4px solid var(--swiss-inset-border); box-shadow: 0 0 0 1px var(--swiss-inset-ring), var(--shadow-elevated); overflow: hidden; }
+.frame { width: 100%; aspect-ratio: 330 / 300; border-radius: 50%; background: var(--surface); border: 3px solid color-mix(in srgb, var(--swiss-inset-border) 88%, transparent); box-shadow: 0 0 0 1px var(--swiss-inset-ring), 0 24px 48px -18px rgb(25 43 64 / 24%); overflow: hidden; }
 .frame svg { display: block; width: 100%; height: 100%; }
 .neighbors { fill: var(--swiss-inset-neighbor); stroke: var(--map-border); stroke-width: .5; opacity: .8; }
-.switzerland { fill: var(--swiss-inset-land); stroke: var(--map-border); stroke-width: .8; }
+.switzerland { stroke: var(--map-border); stroke-width: .72; }
 .railMain { fill: none; stroke: var(--rail-green); stroke-width: 5; stroke-linecap: round; }
 .railReturn { fill: none; stroke: var(--rail-green); stroke-width: 2.2; stroke-dasharray: 6 6; }
 .station { color: var(--rail-green); transform: translate(-10px, -10px); filter: drop-shadow(0 2px 2px rgb(20 70 48 / 18%)); }

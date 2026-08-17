@@ -14,14 +14,20 @@ export function SwissJourneyLogo({ size = 40, className }: SwissJourneyLogoProps
       role="img"
       aria-label="Swiss Journey"
     >
-      <circle cx="20" cy="20" r="20" fill="var(--flight-blue)" />
+      <defs>
+        <linearGradient id="journey-logo-blue" x1="5" y1="4" x2="35" y2="38" gradientUnits="userSpaceOnUse">
+          <stop stopColor="#0ba7e8" />
+          <stop offset="1" stopColor="#376fe0" />
+        </linearGradient>
+      </defs>
+      <circle cx="20" cy="20" r="20" fill="url(#journey-logo-blue)" />
       <path
-        d="M8 27.5 16 15l4.4 6.2L23.5 17 32 27.5z"
+        d="M7 28 14.5 19.5 19.2 24 24.5 15.5 33 28z"
         fill="white"
-        opacity="0.95"
+        opacity="0.97"
       />
-      <path d="M16 15 20.4 21.2 18.6 23.6 13 27.5H8z" fill="white" opacity="0.65" />
-      <circle cx="27" cy="12.5" r="2.4" fill="white" />
+      <path d="M14.5 19.5 17.1 22 19.2 24l-2.8 1.4L13.3 23zM24.5 15.5l3.1 5.3-2.3-1-2.1 1.7z" fill="#bce8fb" />
+      <path d="M7 28c5.2-1.2 9.3-.7 13 0 4.8.9 8.5 1 13 0-4 2-8.3 3-13 3S10.7 30 7 28Z" fill="#d9f2fb" opacity=".78" />
     </svg>
   );
 }
