@@ -1,48 +1,109 @@
 # Swiss Journey
 
-A read-only family travel microsite for the September 2026 Switzerland trip — Montréal → Zürich → Stoos → Interlaken–Jungfrau Region, with a Sep 19 split (home to Montréal / onward to Italy).
+A polished, read-only family travel microsite for a September 2026 journey through Switzerland:
 
-Single scrolling page, premium travel-app feel, real Light/Dark themes, deployed as a static site on GitHub Pages. No backend, no CMS, no fake editing — this is a presentation of a plan the family already made.
+**Montréal → London Heathrow → Zürich → Stoos → Interlaken–Jungfrau Region → Zürich → London Heathrow → Montréal**
 
-## Stack
+The site presents the agreed family itinerary as a premium single-page experience with custom geographic graphics, responsive layouts, and real light and dark themes. It has no backend, CMS, authentication, or editing interface.
 
-- React + TypeScript + Vite
-- CSS Modules for components, global CSS for design tokens/typography/themes
-- Custom SVG + [`d3-geo`](https://github.com/d3/d3-geo) for the map/route graphics (no Leaflet, no Mapbox, no runtime map API)
-- Local geographic assets (Natural Earth land/boundary data, committed as static GeoJSON — no network dependency at runtime)
-- [Playwright](https://playwright.dev/) for screenshot-based visual review and regression
+## Live site
 
-## Getting started
+**[Open Swiss Journey](https://manekineko-mk1.github.io/swiss_travel_plan_2026/)**
+
+The production site is hosted on GitHub Pages. Pushes to `main` automatically run linting, build the Vite application, and deploy the generated `dist/` directory through GitHub Actions.
+
+## Current status
+
+- Phase 1 — Overview: approved and complete
+- Phase 2 — Route: approved and complete
+- Phase 3 — Zürich: next milestone
+- GitHub Pages: live with automatic deployment
+
+See the [implementation tracker](docs/IMPLEMENTATION_TRACKER.md) for the detailed phase checklist.
+
+## Technology
+
+- React 19, TypeScript, and Vite 8
+- CSS Modules plus global design tokens, typography, and themes
+- Custom React SVG graphics and `d3-geo`
+- Local Natural Earth-derived geographic assets
+- Self-hosted Inter and Lora fonts
+- Playwright visual regression tests
+- GitHub Actions and GitHub Pages
+
+Core itinerary content and geographic assets are local, so the page does not require runtime API keys or a map service.
+
+## Local development
+
+Requirements:
+
+- Node.js 24 recommended
+- npm
+
+Install dependencies and start the development server:
 
 ```bash
-npm install
-npm run dev          # local dev server
-npm run build         # production build to dist/
-npm run preview       # preview the production build
-npm run test:visual   # Playwright screenshot comparison against ui/*_approved.png
+npm ci
+npm run dev
 ```
 
-## Project documents
+Vite prints the local URL, normally `http://localhost:5173/`.
 
-| File | Purpose |
-|---|---|
-| [`docs/`](docs/) | Documentation index |
-| [`docs/prompt.md`](docs/prompt.md) | Product + engineering brief — the locked spec for the whole site |
-| [`docs/IMPLEMENTATION_PLAN.md`](docs/IMPLEMENTATION_PLAN.md) | Architecture decisions, phases, problems/decisions log |
-| [`docs/IMPLEMENTATION_TRACKER.md`](docs/IMPLEMENTATION_TRACKER.md) | At-a-glance progress tracker (mirrors the plan's phases) |
-| [`docs/overview_page_technical_analysis.md`](docs/overview_page_technical_analysis.md) | Technical recipe for the Overview map/graphics |
-| [`source/switzerland_trip_master_plan_2026.md`](source/switzerland_trip_master_plan_2026.md) | Source of truth for trip facts, dates, and itinerary decisions |
-| [`ui/*_approved.png`](ui) | Approved visual references — the acceptance target for each section |
+## Commands
 
-## Source of truth hierarchy
+```bash
+npm run dev          # Start the Vite development server
+npm run lint         # Run Oxlint
+npm run build        # Type-check and create the production dist/ build
+npm run preview      # Preview the production build locally
+npm run test:visual  # Run Playwright visual and interaction tests
+```
 
-1. **Trip facts** — `source/switzerland_trip_master_plan_2026.md`
-2. **Visual design** — the approved PNGs in `ui/`
-3. **Product/engineering rules** — `docs/prompt.md` (supersedes small mock details)
-4. **Execution state** — `docs/IMPLEMENTATION_PLAN.md` / `docs/IMPLEMENTATION_TRACKER.md`
+If Playwright's Chromium browser is not installed yet:
 
-## Status
+```bash
+npx playwright install chromium
+```
 
-Phase 1 (Overview) is approved and complete. Phase 2 (Route) is the next milestone.
+## Project structure
 
-Build order is Overview → Route → Zürich → Stoos → Interlaken–Jungfrau → whole-page integration → dark theme → deployment, with a visual screenshot review gate between each section. See [`docs/IMPLEMENTATION_TRACKER.md`](docs/IMPLEMENTATION_TRACKER.md) for current progress.
+```text
+src/
+├── app/             Application shell
+├── components/      Shared interface components
+├── data/            Typed trip and geographic data
+├── graphics/        Custom SVG and d3-geo graphics
+├── sections/        Overview, Route, and destination sections
+└── styles/          Global tokens, typography, and themes
+
+source/              Master travel plan and factual source of truth
+ui/                  Approved visual acceptance references
+tests/visual/        Playwright tests, baselines, and review captures
+docs/                Product, technical, and implementation documentation
+.github/workflows/   GitHub Pages deployment automation
+```
+
+## Source-of-truth hierarchy
+
+1. [Master travel plan](source/switzerland_trip_master_plan_2026.md) — trip facts, dates, bookings, and itinerary decisions
+2. [Approved UI references](ui/) — visual acceptance targets
+3. [Product and engineering brief](docs/prompt.md) — locked implementation and content rules
+4. [Implementation plan](docs/IMPLEMENTATION_PLAN.md) and [tracker](docs/IMPLEMENTATION_TRACKER.md) — execution state and decisions
+
+Open itinerary details remain explicitly marked as not finalized rather than being presented as confirmed.
+
+## Deployment
+
+The workflow at [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml) runs automatically on pushes to `main` and can also be started manually from the repository's **Actions** tab.
+
+The Vite production base is `/swiss_travel_plan_2026/`, matching the GitHub Pages repository subpath.
+
+## Visual workflow
+
+Each major section follows the same review loop:
+
+1. Implement against the approved PNG.
+2. Capture fixed-viewport Playwright screenshots.
+3. Compare composition, typography, spacing, artwork, and responsive behavior.
+4. Iterate until the section belongs to the approved visual system.
+5. Stop at the section review gate before starting the next destination.

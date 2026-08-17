@@ -172,8 +172,8 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 - ✅ Production build currently passes
 - ✅ GitHub Actions workflow (`.github/workflows/deploy-pages.yml`)
 - ✅ Vite `base` configured for `/swiss_travel_plan_2026/`
-- ⬜ Enable Pages with **GitHub Actions** as the publishing source in repository settings
-- ⬜ Test repository subpath
+- ✅ GitHub Pages enabled with **GitHub Actions** as the publishing source
+- ✅ Live repository subpath verified at `https://manekineko-mk1.github.io/swiss_travel_plan_2026/`
 - ⬜ Final external-link check
 - ⬜ Final mobile check
 

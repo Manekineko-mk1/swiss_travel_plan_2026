@@ -540,8 +540,8 @@ The Overview proves that the architecture, CSS, SVG, and asset strategy can reac
 - [x] production build currently passes
 - [x] GitHub Actions build/deploy workflow
 - [x] Vite Pages base path for the repository subpath
-- [ ] enable GitHub Pages with **GitHub Actions** as the source in repository settings
-- [ ] test repository subpath
+- [x] GitHub Pages enabled with **GitHub Actions** as the source
+- [x] live repository subpath verified at `https://manekineko-mk1.github.io/swiss_travel_plan_2026/`
 - [ ] final external-link check
 - [ ] final mobile check
 
