@@ -21,25 +21,25 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 |---|---|---|
 | 0 | Repository bootstrap | ✅ |
 | 1 | Design foundation + **Overview** fidelity proof | ✅ Approved August 16, 2026 |
-| 2 | Route | ⬜ Next milestone |
-| 3 | Zürich | ⏭️ |
+| 2 | Route | ✅ Approved August 17, 2026 |
+| 3 | Zürich | ⬜ Next milestone |
 | 4 | Stoos | ⏭️ |
 | 5 | Interlaken–Jungfrau Region | ⏭️ |
 | 6 | Whole-page integration | ⏭️ |
 | 7 | Dark theme | ⏭️ |
 | 8 | Deployment | ⏭️ |
 
-**Current milestone:** Ready for Phase 2 — Route (the lower "Trip Route" portion of `ui/00_overview_approved.png`).
+**Current milestone:** Ready for Phase 3 — Zürich (`ui/01_zurich_approved.png`).
 
-**Scope guardrail:** Phase 1 is approved. Complete and review Route before starting Zürich.
+**Scope guardrail:** Phases 1 and 2 are approved. Complete and review Zürich before starting Stoos.
 
 ---
 
 ## Visual review order (from `docs/prompt.md` §22 / plan §10)
 
 1. ✅ Overview
-2. ⬜ Route
-3. ⬜ Zürich
+2. ✅ Route
+3. ⬜ Zürich — next milestone
 4. ⬜ Stoos
 5. ⬜ Interlaken–Jungfrau Region
 6. ⬜ Mobile pass
@@ -87,20 +87,26 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 
 ---
 
-## Phase 2 — Route ⏭️
+## Phase 2 — Route ✅
 
-- ⬜ Outbound flight band
-- ⬜ Swiss Rail Chapter band
-- ⬜ Return flight band
-- ⬜ Internal anchors (`Jump to section ↗`)
-- ⬜ Google Maps links on airport nodes
-- ⬜ Directionally correct flight icons
-- ⬜ Desktop comparison vs. `ui/00_overview_approved.png` (bottom "Trip Route" portion)
-- ⬜ Responsive pass
+- ✅ Outbound flight band
+- ✅ Swiss Rail Chapter band
+- ✅ Return flight band
+- ✅ Internal anchor destinations prepared (`Jump to section ↗`)
+- ✅ Airport map links reviewed and removed as unnecessary
+- ✅ Directionally correct flight icons
+- ✅ Desktop comparison vs. `ui/00_overview_approved.png` (bottom "Trip Route" portion)
+- ✅ Responsive pass with vertical mobile timelines
+- ✅ Desktop/mobile/dark Playwright baselines and internal-link coverage
+- ✅ User visual approval — August 17, 2026
+
+**Implementation note:** Confirmed BA 94, LX319, LX324, and BA 95 schedules and booking references are recorded in the master plan and Route data. The completed polish passes removed miniature flight maps, redundant descriptions, country labels, and airport links; enlarged the typography; aligned the shared first/middle/final flight columns; split flight lines cleanly around centered plane badges; and adopted the approved continuous-line/station-node rail treatment with icons positioned over their labels.
+
+**Exit criteria:** Three polished route bands, confirmed flight details, internal chapter links, responsive vertical timelines, dark-theme treatment, and committed visual baselines. **Met and approved August 17, 2026.**
 
 ---
 
-## Phase 3 — Zürich ⏭️
+## Phase 3 — Zürich ⬜ Next
 
 - ⬜ Zürich hero
 - ⬜ Quick facts

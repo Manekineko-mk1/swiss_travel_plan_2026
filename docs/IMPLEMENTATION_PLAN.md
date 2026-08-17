@@ -2,8 +2,8 @@
 
 ## Project status
 
-- **Status:** Phase 1 approved and complete
-- **Current milestone:** Ready for Phase 2 — Route
+- **Status:** Phase 2 approved and complete
+- **Current milestone:** Ready for Phase 3 — Zürich
 - **Deployment target:** GitHub Pages / static hosting
 - **Application type:** Single-page, read-only travel microsite
 - **Previous vanilla/self-contained HTML implementation:** Rejected as the production architecture
@@ -453,20 +453,24 @@ A minimal static React app builds successfully and the source/reference files ar
 ### Exit criteria
 The Overview proves that the architecture, CSS, SVG, and asset strategy can reach the approved level of polish.
 
-**Review gate cleared:** Overview approved on August 16, 2026. Phase 2 may begin.
+**Review gate cleared:** Overview approved on August 16, 2026. Phase 2 subsequently completed and was approved on August 17, 2026.
 
 ---
 
 ## Phase 2 — Route
 
-- [ ] outbound flight band
-- [ ] Swiss Rail Chapter band
-- [ ] return flight band
-- [ ] internal anchors
-- [ ] Google Maps links
-- [ ] directionally correct flight icons
-- [ ] desktop comparison
-- [ ] responsive pass
+- [x] outbound flight band
+- [x] Swiss Rail Chapter band
+- [x] return flight band
+- [x] internal anchor destinations prepared for the future area sections
+- [x] airport map links reviewed and removed as unnecessary
+- [x] directionally correct flight icons
+- [x] desktop comparison
+- [x] responsive pass
+
+### Review gate
+
+**Review gate cleared:** Route approved on August 17, 2026. Phase 3 may begin in the next work session; Zürich has not been started yet.
 
 ---
 
@@ -615,7 +619,7 @@ The in-app browser runtime was unavailable during implementation. The repository
 
 ## Milestone approval: Phase 1
 
-The Overview implementation and its final visual refinements were approved on August 16, 2026. The Phase 1 review gate is closed. Route remains intentionally unimplemented and is the next milestone.
+The Overview implementation and its final visual refinements were approved on August 16, 2026. The Phase 1 review gate is closed, and the subsequently approved Route section now carries that visual language into Phase 2.
 
 ## Post-approval Overview tightening pass
 
@@ -638,7 +642,25 @@ Accepted deviations remain the user-requested removal of the sustainability stri
 
 # 16. Next steps
 
-1. Begin **Phase 2 — Route**.
-2. Implement the three distinct outbound, Swiss rail, and return route bands.
-3. Capture and compare the Route section against the lower portion of `ui/00_overview_approved.png`.
-4. Stop at the Route review gate before beginning Zürich.
+1. Begin **Phase 3 — Zürich** in the next work session.
+2. Re-read `docs/zurich_page_technical_analysis.md`, `source/switzerland_trip_master_plan_2026.md`, and `ui/01_zurich_approved.png` before implementation.
+3. Build the Zürich hero, quick facts, shared rail strip, concrete attractions, and read-only sample plan.
+4. Stop at the Zürich visual-review gate before beginning Stoos.
+
+## Phase 2 implementation notes
+
+- Added a dedicated, data-driven `RouteSection` with outbound, Swiss rail, and return bands.
+- Removed the low-value miniature world-route illustrations to give the itinerary text more room.
+- Corrected the return direction to Zürich Airport → London Heathrow → Montréal and oriented flight glyphs accordingly.
+- Removed the airport Google Maps links after review and retained the useful internal anchors for Zürich, Stoos, and Interlaken–Jungfrau.
+- Recorded the confirmed BA 94, LX319, LX324, and BA 95 schedules and booking references in both the Route data and master travel plan.
+- Increased Route typography, normalized connector lengths, centered plane badges within flight lines, and positioned train station icons directly above their corresponding rail labels.
+- Followed the approved rail-band treatment more closely: train icons now act as station nodes on a continuous green line and sit directly above their aligned stop labels; flight lines leave a deliberate gap around their centered plane badges.
+- Redistributed the full desktop row width across the aligned route columns, moved nodes/connectors onto the route-tag centerline, increased the information type scale, kept Interlaken–Jungfrau Region on one line, and pulled the final rail Zürich inward from the card edge.
+- Normalized the final desktop anchors across bands: the first cities share one left edge, Heathrow remains centered, and Zürich Airport / rail-return Zürich / Montréal share the final column; the route-type column now clears every first node without overlap.
+- Reworked the desktop bands into vertical mobile timelines rather than scaling the desktop composition down.
+- Added Route desktop/mobile/dark screenshot baselines plus internal-link coverage. Full Playwright suite: 7 passing tests.
+
+## Milestone approval: Phase 2
+
+The Route implementation and its iterative alignment, typography, spacing, rail-line, flight-detail, responsive, and dark-theme refinements were approved on August 17, 2026. The Phase 2 review gate is closed. Zürich is the next milestone and remains unimplemented.

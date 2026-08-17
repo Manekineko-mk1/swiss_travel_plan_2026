@@ -6,7 +6,7 @@ import styles from './OverviewSection.module.css';
 
 export function OverviewSection() {
   return (
-    <section className={styles.section} aria-labelledby="overview-heading">
+    <section id="overview" className={styles.section} aria-labelledby="overview-heading">
       <div className={styles.heading}>
         <h1 id="overview-heading">Trip Route Overview</h1>
         <p>Flights take you there, trains take you deeper.</p>

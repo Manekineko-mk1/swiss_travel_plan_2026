@@ -45,7 +45,9 @@ button {
   gap: 8px;
 }
 
-main { display: block; }
+main { display: flex; flex-direction: column; gap: 8px; }
+
+html { scroll-behavior: smooth; }
 
 @media (prefers-reduced-motion: reduce) {
   *,

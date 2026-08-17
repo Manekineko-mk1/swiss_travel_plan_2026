@@ -211,21 +211,21 @@ Why this is accepted:
 
 # 4. Flight Plan
 
-## Outbound — already partially booked
+## Outbound — booked
 
 ### Sep 11 / Sep 12
-**BA94**
+**BA 94 — booking XLOJZZ**
 - Montréal (YUL) → London Heathrow (LHR)
-- Departure: **Sep 11 around 22:00**
+- Departure: **Sep 11 at 22:00**
 - Arrival: **Sep 12 at 09:40**
 - Ticket secured
 
 ### London → Zürich
-**Still to book**
-- Prefer LHR → ZRH
-- Avoid airport transfer to Gatwick / London City
-- Do not force an unnecessarily tight connection after an overnight transatlantic flight
-- Goal: arrive Zürich in the **afternoon**
+**LX319 — bookings X5GSZO and X5LKPK**
+- London Heathrow (LHR) → Zürich Airport (ZRH)
+- Departure: **Sep 12 at 12:10**
+- Arrival: **Sep 12 at 14:50**
+- Confirmed
 
 ---
 
@@ -233,21 +233,22 @@ Why this is accepted:
 
 ### Jesse + Mother
 
-Preferred booking structure:
+Confirmed flights:
 
-**ZRH → LHR → YUL on ONE ticket**
+- **LX324 — bookings X5GSZO and X5LKPK**
+  - Zürich Airport (ZRH) → London Heathrow (LHR)
+  - Departure: **15:35**
+  - Arrival: **16:25**
+- **BA 95 — booking XLOJZZ**
+  - London Heathrow (LHR) → Montréal (YUL)
+  - Departure: **18:05**
+  - Arrival: **20:15**
 
-Operational goal:
+Travel-day plan:
 - leave Matten / Interlaken area early morning
 - reach Zürich Airport with generous margin
 - connect through Heathrow
-- arrive Montréal the same day if airline schedule permits
-
-Why one ticket matters:
-- protected connection
-- easier baggage handling
-- airline responsibility if the first segment is disrupted
-- better than separately purchasing ZRH→LHR and LHR→YUL
+- arrive Montréal the same day at **20:15**
 
 ### Sister + Husband
 - leave the Switzerland group on Sep 19
@@ -260,7 +261,7 @@ Why one ticket matters:
 
 | Date | Area | Overnight | High-level plan | Flexibility |
 |---|---|---|---|---|
-| **Fri Sep 11** | Montréal → London | Flight | BA94 overnight | Fixed |
+| **Fri Sep 11** | Montréal → London | Flight | BA 94 overnight | Fixed |
 | **Sat Sep 12** | Zürich | Zürich | Arrival, settle in, easy lake / city walk | Flexible |
 | **Sun Sep 13** | Zürich | Zürich | Sister-led city day | Very flexible |
 | **Mon Sep 14** | Zürich → Stoos | Stoos Lodge | Relaxed transfer into mountains | Flexible transport window |
@@ -277,7 +278,7 @@ Why one ticket matters:
 ## Sep 12 — Arrival Day
 
 ### Hard anchor
-- BA94 scheduled into Heathrow at 09:40
+- BA 94 scheduled into Heathrow at 09:40
 
 ### Still TBD
 - LHR → ZRH flight
@@ -1234,12 +1235,12 @@ Can choose more physical options separately when safe:
 ## Hard anchors
 These matter enough to schedule around:
 
-- BA94 Sep 11
-- LHR → ZRH flight once booked
+- BA 94 Sep 11
+- LX319 LHR → ZRH on Sep 12
 - accommodation check-in / checkout constraints
 - last chairlift / funicular services
 - Jungfraujoch reserved time
-- Sep 19 ZRH → LHR → YUL flights
+- LX324 and BA 95 on Sep 19
 - seasonal operating days
 
 ## Flexible targets
@@ -1290,8 +1291,8 @@ Official:
 # 32. Booking / Purchase Checklist
 
 ## Highest priority — flights
-- [ ] Book LHR → ZRH for Sep 12
-- [ ] Book Sep 19 ZRH → LHR → YUL for Jesse + Mother on one ticket
+- [x] Book LX319 LHR → ZRH for Sep 12
+- [x] Book LX324 ZRH → LHR and BA 95 LHR → YUL for Sep 19
 - [ ] Confirm sister + husband's Italy route later
 
 ## Accommodation
@@ -1333,8 +1334,7 @@ Official:
 # 33. Things Still TBD
 
 ## Flights
-- exact LHR → ZRH flight
-- exact Sep 19 ZRH → LHR → YUL itinerary
+- booked; re-check terminals, baggage handling, and connection instructions before travel
 
 ## Sister + Husband
 - exact Italy destination
@@ -1479,7 +1479,7 @@ The plan is intentionally detailed **before** the trip so the family does not ne
 - Swiss Half Fare Card + 4-Day Jungfrau Travel Pass
 - Jungfraujoch grand loop concept
 - Schynige Platte + Lake Brienz + Iseltwald preferred Sep 18 plan
-- Sep 19 same-day ZRH → LHR → YUL strategy on one ticket
+- confirmed Sep 19 LX324 ZRH → LHR and BA 95 LHR → YUL itinerary
 
 ## Next update should happen after
 1. flights are booked
