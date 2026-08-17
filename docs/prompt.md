@@ -63,7 +63,7 @@ These are the visual acceptance references.
 This document contains product and engineering decisions that supersede small details visible in the mocks.
 
 ## D. Engineering execution plan
-`IMPLEMENTATION_PLAN.md`
+`docs/IMPLEMENTATION_PLAN.md`
 
 Use this to coordinate implementation phases, progress, problems, resolutions, and next steps. Keep it current while working.
 
@@ -198,8 +198,9 @@ swiss-journey/
 │   └── visual/
 ├── source/
 ├── ui/
-├── IMPLEMENTATION_PLAN.md
-├── README_HANDOFF.md
+├── docs/
+│   ├── IMPLEMENTATION_PLAN.md
+│   └── README_HANDOFF.md
 ├── package.json
 ├── vite.config.ts
 └── tsconfig.json
@@ -663,7 +664,7 @@ The production-quality first version is done when:
 - visual screenshot tests exist for key viewports
 - `npm run build` succeeds
 - GitHub Pages deployment succeeds
-- `IMPLEMENTATION_PLAN.md` is current
+- `docs/IMPLEMENTATION_PLAN.md` is current
 
 ---
 
@@ -674,13 +675,13 @@ Do **not** immediately implement the full page.
 1. Read this prompt.
 2. Read `source/switzerland_trip_master_plan_2026.md`.
 3. Inspect all four approved UI references.
-4. Read `IMPLEMENTATION_PLAN.md`.
+4. Read `docs/IMPLEMENTATION_PLAN.md`.
 5. Initialize the React + TypeScript + Vite project if it has not already been initialized.
 6. Establish design tokens, global typography, theme foundation, and the minimum app shell required for the first section.
 7. Implement **Overview only**.
 8. Add its custom SVG / map assets.
 9. Render and compare it against `ui/00_overview_approved.png`.
-10. Record progress and any deviations in `IMPLEMENTATION_PLAN.md`.
+10. Record progress and any deviations in `docs/IMPLEMENTATION_PLAN.md`.
 11. Stop for review before building Route.
 
 The first milestone is not `the page works`.

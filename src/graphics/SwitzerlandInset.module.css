@@ -1,0 +1,10 @@
+.frame { width: 100%; aspect-ratio: 330 / 300; border-radius: 50%; background: var(--surface); border: 4px solid var(--swiss-inset-border); box-shadow: 0 0 0 1px var(--swiss-inset-ring), var(--shadow-elevated); overflow: hidden; }
+.frame svg { display: block; width: 100%; height: 100%; }
+.neighbors { fill: var(--swiss-inset-neighbor); stroke: var(--map-border); stroke-width: .5; opacity: .8; }
+.switzerland { fill: var(--swiss-inset-land); stroke: var(--map-border); stroke-width: .8; }
+.railMain { fill: none; stroke: var(--rail-green); stroke-width: 5; stroke-linecap: round; }
+.railReturn { fill: none; stroke: var(--rail-green); stroke-width: 2.2; stroke-dasharray: 6 6; }
+.station { color: var(--rail-green); transform: translate(-10px, -10px); filter: drop-shadow(0 2px 2px rgb(20 70 48 / 18%)); }
+.trainBadge { color: var(--rail-green); }
+.trainBadge circle { fill: var(--surface); stroke: color-mix(in srgb, var(--rail-green) 26%, transparent); stroke-width: 1; filter: drop-shadow(0 4px 5px rgb(25 74 51 / 18%)); }
+.label { font-family: var(--font-ui); font-size: 12px; font-weight: 600; fill: var(--text-primary); paint-order: stroke; stroke: var(--surface); stroke-width: 4px; }

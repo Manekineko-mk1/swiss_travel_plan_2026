@@ -2,8 +2,8 @@
 
 ## Project status
 
-- **Status:** Ready for production implementation
-- **Current milestone:** Project bootstrap + Overview fidelity proof
+- **Status:** Phase 1 approved and complete
+- **Current milestone:** Ready for Phase 2 — Route
 - **Deployment target:** GitHub Pages / static hosting
 - **Application type:** Single-page, read-only travel microsite
 - **Previous vanilla/self-contained HTML implementation:** Rejected as the production architecture
@@ -64,7 +64,7 @@ Controls factual travel content and decisions.
 Controls visual direction.
 
 ## Product / engineering rules
-`prompt.md`
+`docs/prompt.md`
 
 Controls the implementation constraints and known corrections to the mock content.
 
@@ -422,14 +422,14 @@ No runtime server is required.
 
 ## Phase 0 — Repository bootstrap
 
-- [ ] initialize Git repository
-- [ ] initialize Vite React + TypeScript app
-- [ ] install minimum dependencies
-- [ ] add GitHub Pages-safe Vite config
-- [ ] create target folder structure
-- [ ] place source / UI reference files
-- [ ] establish lint / formatting only if they stay lightweight
-- [ ] confirm clean `npm run build`
+- [x] initialize Git repository
+- [x] initialize Vite React + TypeScript app
+- [x] install minimum dependencies
+- [x] add GitHub Pages-safe Vite config
+- [x] create target folder structure needed for Overview
+- [x] place source / UI reference files
+- [x] establish lightweight linting with Oxlint
+- [x] confirm clean `npm run build`
 
 ### Exit criteria
 A minimal static React app builds successfully and the source/reference files are organized correctly.
@@ -438,22 +438,22 @@ A minimal static React app builds successfully and the source/reference files ar
 
 ## Phase 1 — Design foundation + Overview fidelity proof
 
-- [ ] create global tokens
-- [ ] create typography foundation
-- [ ] create Light / Dark theme mechanism
-- [ ] create minimal header shell
-- [ ] create Overview layout
-- [ ] create world / Europe route graphic
-- [ ] create Switzerland inset graphic
-- [ ] create overview leg summary strip
-- [ ] capture desktop screenshot
-- [ ] compare to `00_overview_approved.png`
-- [ ] iterate until visually convincing
+- [x] create global tokens
+- [x] create typography foundation
+- [x] create Light / Dark theme mechanism
+- [x] create minimal header shell
+- [x] create Overview layout
+- [x] create world / Europe route graphic
+- [x] create Switzerland inset graphic
+- [x] create overview leg summary strip
+- [x] capture desktop screenshot
+- [x] compare to `00_overview_approved.png`
+- [x] iterate until visually convincing
 
 ### Exit criteria
 The Overview proves that the architecture, CSS, SVG, and asset strategy can reach the approved level of polish.
 
-**Do not proceed to Route until this milestone is reviewed.**
+**Review gate cleared:** Overview approved on August 16, 2026. Phase 2 may begin.
 
 ---
 
@@ -557,6 +557,19 @@ The Overview proves that the architecture, CSS, SVG, and asset strategy can reac
 - [x] custom SVG / asset-pipeline requirement identified
 - [x] Playwright visual-comparison workflow selected
 
+## Completed in Overview implementation
+
+- [x] React 19 + TypeScript + Vite 8 application shell
+- [x] GitHub Pages repository base path
+- [x] local Natural Earth-derived world and Switzerland GeoJSON assets
+- [x] `d3-geo` world and Swiss projections rendered through owned SVG markup
+- [x] art-directed outbound/return flight paths, location pins, plane markers, rail path, and station nodes
+- [x] approved-reference-like header, map/inset overlap, and three-leg summary cards
+- [x] local Inter/Lora typography, theme tokens, persisted Light/Dark selection, and reduced-motion foundation
+- [x] responsive mobile re-composition rather than a scaled desktop map
+- [x] Playwright desktop, mobile, dark-theme, and persistence coverage with committed baselines
+- [x] clean `npm run build`, `npm run lint`, and Playwright test run
+
 ## Not carried forward
 
 The following old assumptions are deliberately removed:
@@ -584,17 +597,31 @@ The mock quality depends on iterative CSS/SVG/image work. The project therefore 
 
 The rail strip and small UI primitives should be reusable. Zürich, Stoos, and Jungfrau should remain separate compositions to protect their distinct visual identities.
 
+## Decision: vector-led geographic texture for the Overview proof
+
+The current Overview uses committed Natural Earth vector geometry, SVG gradients, graticules, and contour patterns rather than adding a raster relief file. This keeps the proof local, themeable, and lightweight while reaching the pale editorial-map treatment of the approved reference. A raster terrain layer remains optional for later art direction, not a blocker for this milestone.
+
+## Resolution: browser capture environment
+
+The in-app browser runtime was unavailable during implementation. The repository Playwright runner was installed and used directly for repeatable Chromium screenshots at 1120 × 870 and 390 × 844, plus a dark-theme persistence capture. These tests are now part of the project.
+
+## Visual comparison notes
+
+- Desktop silhouette, panel footprint, heading position, circular inset scale/overlap, three-column footer, borders, and shadows were tuned through three screenshot passes.
+- Geographic content is deliberately quieter and more editorial than the first pass; route direction and required labels remain clear.
+- The Switzerland inset is cartographically grounded but its rail geometry and labels are art-directed for legibility, matching the approved-design intent.
+- The world graphic uses separately clipped North American and European projections, matching the reference's editorial zoom while keeping each airport anchored to real coordinates. Outbound and return are rendered as four explicit directed flight legs through Heathrow.
+- Mobile uses a cropped North Atlantic route above a centered Swiss inset, followed by stacked summary legs.
+
+## Milestone approval: Phase 1
+
+The Overview implementation and its final visual refinements were approved on August 16, 2026. The Phase 1 review gate is closed. Route remains intentionally unimplemented and is the next milestone.
+
 ---
 
 # 16. Next steps
 
-1. Open the handoff package in VS Code.
-2. Read `README_HANDOFF.md`.
-3. Initialize the React + TypeScript + Vite app in the project root.
-4. Create the target folder structure without deleting `source/`, `ui/`, `prompt.md`, or this plan.
-5. Confirm `npm run build` works.
-6. Start **Phase 1 only**.
-7. Implement Overview.
-8. Produce the first screenshot comparison.
-9. Update this file with actual progress / issues / decisions.
-10. Review Overview before continuing to Route.
+1. Begin **Phase 2 — Route**.
+2. Implement the three distinct outbound, Swiss rail, and return route bands.
+3. Capture and compare the Route section against the lower portion of `ui/00_overview_approved.png`.
+4. Stop at the Route review gate before beginning Zürich.

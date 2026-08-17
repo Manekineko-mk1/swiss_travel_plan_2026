@@ -10,10 +10,14 @@ The previous self-contained HTML implementation is intentionally excluded. The n
 
 ```text
 swiss_journey_vscode_handoff/
-├── README_HANDOFF.md
-├── prompt.md
-├── IMPLEMENTATION_PLAN.md
-├── PROJECT_MANIFEST.md
+├── docs/
+│   ├── README_HANDOFF.md
+│   ├── prompt.md
+│   ├── IMPLEMENTATION_PLAN.md
+│   ├── IMPLEMENTATION_TRACKER.md
+│   ├── PROJECT_MANIFEST.md
+│   ├── CODEX_OVERVIEW_IMPLEMENTATION_PROMPT.md
+│   └── overview_page_technical_analysis.md
 ├── source/
 │   └── switzerland_trip_master_plan_2026.md
 └── ui/
@@ -23,7 +27,7 @@ swiss_journey_vscode_handoff/
     └── 03_interlaken_jungfrau_approved.png
 ```
 
-`source/` controls trip facts. `ui/` controls visual acceptance. `prompt.md` controls product and engineering behavior. `IMPLEMENTATION_PLAN.md` tracks execution.
+`source/` controls trip facts. `ui/` controls visual acceptance. `docs/prompt.md` controls product and engineering behavior. `docs/IMPLEMENTATION_PLAN.md` tracks execution.
 
 ---
 
@@ -97,16 +101,16 @@ npm create vite@latest _vite_scaffold -- --template react-ts
 
 Then copy the generated Vite application files into the project root **without overwriting**:
 
-- `prompt.md`
-- `IMPLEMENTATION_PLAN.md`
-- `README_HANDOFF.md`
-- `PROJECT_MANIFEST.md`
+- `docs/prompt.md`
+- `docs/IMPLEMENTATION_PLAN.md`
+- `docs/README_HANDOFF.md`
+- `docs/PROJECT_MANIFEST.md`
 - `source/`
 - `ui/`
 
 After copying, remove `_vite_scaffold`.
 
-An alternative is to let your VS Code coding agent perform this bootstrap using `prompt.md` and `IMPLEMENTATION_PLAN.md`, but review the diff before accepting it.
+An alternative is to let your VS Code coding agent perform this bootstrap using `docs/prompt.md` and `docs/IMPLEMENTATION_PLAN.md`, but review the diff before accepting it.
 
 ---
 
@@ -138,7 +142,7 @@ The initial build should succeed cleanly.
 
 # 7. Create the target source structure
 
-Use the structure defined in `prompt.md` and `IMPLEMENTATION_PLAN.md`.
+Use the structure defined in `docs/prompt.md` and `docs/IMPLEMENTATION_PLAN.md`.
 
 At minimum, create:
 
@@ -167,7 +171,7 @@ Do not move or delete `source/` or `ui/`; they are project reference material, n
 
 Use this as the first instruction in VS Code:
 
-> Read `prompt.md`, `IMPLEMENTATION_PLAN.md`, `source/switzerland_trip_master_plan_2026.md`, and inspect all four files in `ui/`. Do not build the whole application. Bootstrap the React + TypeScript + Vite project according to the plan, establish the design-token/theme foundation, and implement the Overview section only. Treat `ui/00_overview_approved.png` as the visual acceptance reference. Create custom SVG/map assets rather than a crude placeholder route diagram. After implementation, run the build, capture a screenshot at a reference-like desktop viewport, compare it to the approved mock, update `IMPLEMENTATION_PLAN.md` with progress/problems/resolutions, and stop for review before Route.
+> Read `docs/prompt.md`, `docs/IMPLEMENTATION_PLAN.md`, `source/switzerland_trip_master_plan_2026.md`, and inspect all four files in `ui/`. Do not build the whole application. Bootstrap the React + TypeScript + Vite project according to the plan, establish the design-token/theme foundation, and implement the Overview section only. Treat `ui/00_overview_approved.png` as the visual acceptance reference. Create custom SVG/map assets rather than a crude placeholder route diagram. After implementation, run the build, capture a screenshot at a reference-like desktop viewport, compare it to the approved mock, update `docs/IMPLEMENTATION_PLAN.md` with progress/problems/resolutions, and stop for review before Route.
 
 This keeps the agent from racing ahead and producing five mediocre sections at once.
 
@@ -202,7 +206,7 @@ For Overview:
 4. review first-glance silhouette and hierarchy
 5. inspect spacing, typography, card proportions, map geometry, colors, shadows, and icon sizes
 6. iterate
-7. update `IMPLEMENTATION_PLAN.md`
+7. update `docs/IMPLEMENTATION_PLAN.md`
 8. only then approve Route work
 
 Reference Overview image size: **1120 × 870**.
@@ -274,7 +278,7 @@ When you want a design review, send:
 - the current screenshot
 - the corresponding approved mock
 - any intentional deviations
-- the relevant updated portion of `IMPLEMENTATION_PLAN.md`
+- the relevant updated portion of `docs/IMPLEMENTATION_PLAN.md`
 
 A strong review request is:
 

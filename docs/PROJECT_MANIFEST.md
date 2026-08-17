@@ -4,13 +4,13 @@ This file replaces the old `FILES_TO_UPLOAD.md`. The project is now being handed
 
 ## Required project-reference files
 
-### 1. `prompt.md`
+### 1. `docs/prompt.md`
 Production build brief and engineering constraints.
 
-### 2. `IMPLEMENTATION_PLAN.md`
+### 2. `docs/IMPLEMENTATION_PLAN.md`
 Engineering source of truth for architecture, phases, progress, problems, resolutions, and next steps.
 
-### 3. `README_HANDOFF.md`
+### 3. `docs/README_HANDOFF.md`
 Local VS Code / Git / Vite handoff instructions.
 
 ### 4. `source/switzerland_trip_master_plan_2026.md`
@@ -50,10 +50,14 @@ and treat them as rejected implementation history, not as source-of-truth UI.
 
 ```text
 swiss-journey/
-├── README_HANDOFF.md
-├── PROJECT_MANIFEST.md
-├── prompt.md
-├── IMPLEMENTATION_PLAN.md
+├── docs/
+│   ├── README_HANDOFF.md
+│   ├── PROJECT_MANIFEST.md
+│   ├── prompt.md
+│   ├── IMPLEMENTATION_PLAN.md
+│   ├── IMPLEMENTATION_TRACKER.md
+│   ├── CODEX_OVERVIEW_IMPLEMENTATION_PROMPT.md
+│   └── overview_page_technical_analysis.md
 ├── source/
 │   └── switzerland_trip_master_plan_2026.md
 ├── ui/
