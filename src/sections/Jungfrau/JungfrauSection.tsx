@@ -1,5 +1,4 @@
 import {
-  ArrowRight,
   CableCar,
   CalendarDays,
   CheckCircle2,
@@ -94,7 +93,7 @@ export function JungfrauSection() {
       <section className={styles.passPanel} aria-labelledby="jungfrau-pass-heading">
         <div className={styles.passIntro}><p className={styles.kicker}>A simpler four-day block</p><h3 id="jungfrau-pass-heading">Planning Notes &amp; Pass Strategy</h3><p>The Jungfrau Travel Pass covers included regional trains, buses, boats, and many mountain excursions.</p><div className={styles.passRecommendation}><Ticket size={18} /><div><strong>Recommended</strong><b>Half Fare Card + 4-Day Jungfrau Travel Pass</b><span>Best for flexible weather swaps and less ticket friction.</span></div></div></div>
         <div className={styles.passOptions}>{jungfrauPassOptions.map((option) => <div className={`${styles.passOption} ${option.emphasis ? styles.passOptionEmphasis : ''}`} key={option.title}><span>{option.emphasis ? <CheckCircle2 size={16} /> : <Info size={16} />}</span><div><strong>{option.title}</strong><p>{option.detail}</p></div></div>)}</div>
-        <div className={styles.railExperiences}><h4>Three railway experiences</h4>{jungfrauRailExperiences.map((experience) => { const Icon = icons[experience.icon]; return <div key={experience.title}><Icon size={16} /><p><strong>{experience.title}</strong><span>{experience.detail}</span></p><ArrowRight size={13} /></div>; })}</div>
+        <div className={styles.railExperiences}><h4>Three railway experiences</h4>{jungfrauRailExperiences.map((experience) => { const Icon = icons[experience.icon]; return <div key={experience.title}><Icon size={17} /><p><strong>{experience.title}</strong><span>{experience.detail}</span></p></div>; })}</div>
       </section>
     </section>
   );

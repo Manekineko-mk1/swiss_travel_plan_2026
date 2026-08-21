@@ -73,12 +73,11 @@
 .passOption p { margin: 3px 0 0; color: var(--text-secondary); font-size: .62rem; line-height: 1.35; }
 .passOptionEmphasis { background: var(--jungfrau-accent-soft); }
 .railExperiences { display: grid; align-content: center; gap: 7px; }
-.railExperiences h4 { margin: 0 0 3px; color: var(--text-primary); font-family: var(--font-display); font-size: .91rem; }
-.railExperiences > div { display: grid; grid-template-columns: 19px 1fr 13px; align-items: center; gap: 7px; color: var(--jungfrau-accent); }
+.railExperiences h4 { margin: 0 0 4px; color: var(--text-primary); font-family: var(--font-display); font-size: .98rem; }
+.railExperiences > div { display: grid; grid-template-columns: 21px 1fr; align-items: center; gap: 8px; color: var(--jungfrau-accent); }
 .railExperiences p { display: flex; flex-direction: column; gap: 2px; margin: 0; }
-.railExperiences strong { color: var(--text-primary); font-size: .65rem; }
-.railExperiences p span { color: var(--text-secondary); font-size: .6rem; line-height: 1.25; }
-.railExperiences > div > svg:last-child { color: var(--text-muted); }
+.railExperiences strong { color: var(--text-primary); font-size: .7rem; }
+.railExperiences p span { color: var(--text-secondary); font-size: .64rem; line-height: 1.3; }
 @media (max-width: 980px) {
   .facts { margin-inline: 18px; }
   .highlightGrid { grid-template-columns: repeat(3, 1fr); }
