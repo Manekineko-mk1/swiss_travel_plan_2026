@@ -86,6 +86,11 @@
   .flight .connector i::before, .flight .connector i::after { display: none; }
   .rail .stop { padding: 15px 5px 10px 44px; }
   .rail .stopNode { top: 14px; left: 0; }
+  /* Reset the desktop stop-specific offsets; mobile uses one shared rail line. */
+  .rail .timelinePart:nth-child(1) .stopNode,
+  .rail .timelinePart:nth-child(2) .stopNode,
+  .rail .timelinePart:nth-child(3) .stopNode,
+  .rail .timelinePart:nth-child(4) .stopNode { left: 0; }
   .rail .stopCopy { position: static; width: auto; align-items: flex-start; text-align: left; }
   .rail .timeline::before { display: none; }
   .rail .connector { display: block; }

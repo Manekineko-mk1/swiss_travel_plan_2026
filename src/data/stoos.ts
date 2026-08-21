@@ -94,7 +94,7 @@ export const stoosGoogleMapsUrl = 'https://www.google.com/maps/search/?api=1&que
 
 export const stoosLogistics: readonly StoosLogisticsItem[] = [
   { title: 'Open Stoos in Google Maps', detail: 'Stoos, Switzerland', href: stoosGoogleMapsUrl, icon: 'mountain' },
-  { title: 'Stoos Lodge', detail: 'Preferred base · 2 rooms to confirm', href: 'https://www.stoos.ch/en/service-providers/stoos-lodge', icon: 'calendar' },
+  { title: 'Stoos Lodge', detail: 'Confirmed · 2 rooms · SL-53554C-1233 / SL-ADB39F-1234', href: 'https://www.stoos.ch/en/service-providers/stoos-lodge', icon: 'calendar' },
   { title: 'Weather & webcams', detail: 'Check visibility, rain, and wind before sunrise', href: 'https://www.stoos.ch/en/pages/weather', icon: 'cloud' },
   { title: 'Lift operating information', detail: 'Confirm chairlift service before the split plan', href: 'https://www.stoos.ch/en/pages/operating-info', icon: 'chairlift' },
   { title: 'Onward: Interlaken–Jungfrau Region', detail: 'Stoos → Lucerne → Luzern–Interlaken Express', href: '#jungfrau', icon: 'train' },
