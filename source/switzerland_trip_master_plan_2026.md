@@ -136,7 +136,8 @@ For Jesse + Mother:
 
 ## Zürich — Sep 12 to Sep 14
 
-**Preferred property:** Mainau 9 / Seefeld area  
+**Confirmed property:** Executive 2BR flat in the city centre - Mainau 9
+**Address:** Mainaustrasse 43 Mainau 9, 8008 Zurich, Switzerland
 **Booking link:** https://www.booking.com/Share-BEsdGqN
 
 Why this location works:
@@ -146,7 +147,7 @@ Why this location works:
 - suitable for sister-led Zürich sightseeing
 - 2-bedroom / 2-bath style is particularly convenient for the family
 
-**Status:** Preferred / booking to confirm
+**Status:** Confirmed
 
 ### Important operational note
 The exact check-out time should be confirmed from the final reservation. Earlier property information suggested approximately **10:00**, so the Sep 14 plan should not depend on an 11:00 checkout.

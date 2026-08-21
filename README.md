@@ -16,7 +16,7 @@ The production site is hosted on GitHub Pages. Pushes to `main` automatically ru
 
 - Phase 1 — Overview: approved and complete
 - Phase 2 — Route: approved and complete
-- Phase 3 — Zürich: next milestone
+- Phase 3 — Zürich: in progress; pending visual review
 - GitHub Pages: live with automatic deployment
 
 See the [implementation tracker](docs/IMPLEMENTATION_TRACKER.md) for the detailed phase checklist.
@@ -27,11 +27,12 @@ See the [implementation tracker](docs/IMPLEMENTATION_TRACKER.md) for the detaile
 - CSS Modules plus global design tokens, typography, and themes
 - Custom React SVG graphics and `d3-geo`
 - Local Natural Earth-derived geographic assets
+- Leaflet with OpenStreetMap tiles for interactive city maps
 - Self-hosted Inter and Lora fonts
 - Playwright visual regression tests
 - GitHub Actions and GitHub Pages
 
-Core itinerary content and geographic assets are local, so the page does not require runtime API keys or a map service.
+Core itinerary content and geographic assets are local. Interactive city maps use OpenStreetMap tiles with attribution, while Google Maps URLs provide optional app/browser handoffs without requiring a Google API key.
 
 ## Local development
 

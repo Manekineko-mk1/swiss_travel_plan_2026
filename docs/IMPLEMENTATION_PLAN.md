@@ -2,8 +2,8 @@
 
 ## Project status
 
-- **Status:** Phase 2 approved and complete
-- **Current milestone:** Ready for Phase 3 — Zürich
+- **Status:** Phase 3 — Zürich in progress
+- **Current milestone:** Zürich visual review gate
 - **Deployment target:** GitHub Pages / static hosting
 - **Application type:** Single-page, read-only travel microsite
 - **Previous vanilla/self-contained HTML implementation:** Rejected as the production architecture
@@ -470,20 +470,21 @@ The Overview proves that the architecture, CSS, SVG, and asset strategy can reac
 
 ### Review gate
 
-**Review gate cleared:** Route approved on August 17, 2026. Phase 3 may begin in the next work session; Zürich has not been started yet.
+**Review gate cleared:** Route approved on August 17, 2026. Phase 3 began on August 21, 2026.
 
 ---
 
 ## Phase 3 — Zürich
 
-- [ ] Zürich hero
-- [ ] quick facts
-- [ ] shared rail strip
-- [ ] concrete attraction cards
-- [ ] read-only 2-day sample plan
-- [ ] `Not finalized yet` treatment
-- [ ] desktop comparison
-- [ ] responsive pass
+- [x] Zürich hero with local editorial waterfront asset
+- [x] quick facts
+- [x] shared rail strip with internal anchors
+- [x] concrete attraction cards (Old Town, Lake Zürich & Seefeld, Bahnhofstrasse, Zürcher Geschnetzeltes)
+- [x] read-only 2-day sample plan and onward morning
+- [x] `Not finalized yet` treatment for open timing
+- [x] desktop comparison against `ui/01_zurich_approved.png`
+- [x] responsive desktop/mobile composition and dark-theme baseline
+- [ ] visual review approval
 
 ---
 
@@ -643,10 +644,9 @@ Accepted deviations remain the user-requested removal of the sustainability stri
 
 # 16. Next steps
 
-1. Begin **Phase 3 — Zürich** in the next work session.
-2. Re-read `docs/zurich_page_technical_analysis.md`, `source/switzerland_trip_master_plan_2026.md`, and `ui/01_zurich_approved.png` before implementation.
-3. Build the Zürich hero, quick facts, shared rail strip, concrete attractions, and read-only sample plan.
-4. Stop at the Zürich visual-review gate before beginning Stoos.
+1. Review the Zürich desktop, mobile, and dark baselines against `ui/01_zurich_approved.png`.
+2. Make any requested visual refinements at the Zürich review gate.
+3. Approve Zürich before beginning Stoos.
 
 ## Phase 2 implementation notes
 
@@ -664,4 +664,15 @@ Accepted deviations remain the user-requested removal of the sustainability stri
 
 ## Milestone approval: Phase 2
 
-The Route implementation and its iterative alignment, typography, spacing, rail-line, flight-detail, responsive, and dark-theme refinements were approved on August 17, 2026. The Phase 2 review gate is closed. Zürich is the next milestone and remains unimplemented.
+The Route implementation and its iterative alignment, typography, spacing, rail-line, flight-detail, responsive, and dark-theme refinements were approved on August 17, 2026. The Phase 2 review gate is closed. Zürich is now the active Phase 3 milestone and is awaiting visual approval.
+
+## Phase 3 implementation notes
+
+- Added a dedicated `ZurichSection` with breadcrumb context, a cinematic hero, four quick facts, concrete attraction cards, a read-only sample plan, an interactive real-data orientation map, logistics, and practical guidance.
+- Added a reusable `SwissRailStrip` for the Zürich chapter with a highlighted current stop and internal anchors for the future Stoos and Jungfrau sections.
+- Added local Zürich imagery under `public/images/zurich/` as optimized WebP assets: waterfront hero, Old Town, Lake Zürich/Seefeld, Bahnhofstrasse, and traditional food.
+- Replaced the mock's save/customize/ideas affordances with read-only content and explicit `Not finalized yet` timing treatment.
+- Added desktop, mobile, and dark Zürich Playwright screenshot baselines. The section is implemented and awaiting user visual approval before Stoos.
+- Tightened the attraction cards by removing the partially covered photo badges, removed the inactive orientation arrow, and added the confirmed Executive 2BR flat / Mainau 9 address to both the map panel and master plan.
+- Replaced generic practical copy with three short-stay essentials: ZVV city-ticket guidance, an approximate 30-minute walking radius from Mainau 9, and a Zürich food / lakefront suggestion grounded in current official Zürich and ZVV guidance.
+- Replaced the hand-authored SVG orientation map with a real Leaflet/OpenStreetMap map using geocoded hotel and point-of-interest coordinates, zoom controls, tiles, attribution, and an approximate 30-minute walking radius. Google Maps URLs remain the navigation handoff; the no-charge Google Maps Embed API remains optional because it still requires a project API key and billing account and does not support this overlay treatment as cleanly.

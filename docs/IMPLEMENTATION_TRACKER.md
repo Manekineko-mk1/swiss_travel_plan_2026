@@ -22,14 +22,14 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 | 0 | Repository bootstrap | ✅ |
 | 1 | Design foundation + **Overview** fidelity proof | ✅ Approved August 16, 2026 |
 | 2 | Route | ✅ Approved August 17, 2026 |
-| 3 | Zürich | ⬜ Next milestone |
+| 3 | Zürich | 🔄 In progress — visual review |
 | 4 | Stoos | ⏭️ |
 | 5 | Interlaken–Jungfrau Region | ⏭️ |
 | 6 | Whole-page integration | ⏭️ |
 | 7 | Dark theme | ⏭️ |
 | 8 | Deployment | ⏭️ |
 
-**Current milestone:** Ready for Phase 3 — Zürich (`ui/01_zurich_approved.png`).
+**Current milestone:** Zürich visual review gate (`ui/01_zurich_approved.png`).
 
 **Scope guardrail:** Phases 1 and 2 are approved. Complete and review Zürich before starting Stoos.
 
@@ -39,7 +39,7 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 
 1. ✅ Overview
 2. ✅ Route
-3. ⬜ Zürich — next milestone
+3. 🔄 Zürich — visual review
 4. ⬜ Stoos
 5. ⬜ Interlaken–Jungfrau Region
 6. ⬜ Mobile pass
@@ -106,16 +106,20 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 
 ---
 
-## Phase 3 — Zürich ⬜ Next
+## Phase 3 — Zürich 🔄 In progress
 
-- ⬜ Zürich hero
-- ⬜ Quick facts
-- ⬜ Shared rail strip
-- ⬜ Concrete attraction cards (Old Town, Lake Zürich & Seefeld, Bahnhofstrasse, Zürcher Geschnetzeltes)
-- ⬜ Read-only 2-day sample plan
-- ⬜ `Not finalized yet` treatment where schedule is open
-- ⬜ Desktop comparison vs. `ui/01_zurich_approved.png`
-- ⬜ Responsive pass
+- ✅ Zürich hero with local editorial waterfront asset
+- ✅ Quick facts
+- ✅ Shared rail strip with internal anchors
+- ✅ Concrete attraction cards (Old Town, Lake Zürich & Seefeld, Bahnhofstrasse, Zürcher Geschnetzeltes)
+- ✅ Read-only 2-day sample plan
+- ✅ `Not finalized yet` treatment where schedule is open
+- ✅ Desktop comparison vs. `ui/01_zurich_approved.png`
+- ✅ Responsive desktop/mobile composition and dark-theme baseline
+- ✅ Zürich refinement pass: confirmed Mainau 9 accommodation, practical transport/food guidance, and approximate 30-minute hotel walking radius
+- ✅ Real Leaflet/OpenStreetMap map with geocoded hotel and point-of-interest coordinates
+- ✅ Google Maps handoffs for the hotel area and named points of interest
+- ⬜ User visual approval
 
 ---
 

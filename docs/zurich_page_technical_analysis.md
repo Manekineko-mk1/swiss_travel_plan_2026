@@ -261,35 +261,31 @@ A small status badge can say:
 
 The mock contains a city-map panel.
 
-Do not add a live map dependency solely to reproduce it.
+Use a real, lightweight map-data surface for this panel so the hotel and nearby attractions remain geographically truthful at the chosen scale. The implementation uses Leaflet with OpenStreetMap tiles and geocoded coordinates for the confirmed Mainau 9 lodging and selected points of interest.
 
-Preferred options:
-
-1. local stylized static map illustration;
-2. locally generated SVG map with selected landmarks;
-3. local raster map derived from an appropriately licensed source and committed with required attribution.
-
-The panel only needs to communicate:
+The panel should communicate:
 
 - Zürich;
 - lake / river orientation;
 - approximate activity cluster;
-- lodging area / Seefeld if useful.
+- lodging area / Seefeld if useful;
+- enough real street detail to make the map useful for planning.
 
-It does **not** need live zoom, pan, traffic, or street-level routing.
+Keep interaction intentionally light: zoom controls and map movement are useful, while traffic, turn-by-turn routing, and other service-heavy features are out of scope.
 
-Use an external Google Maps link for actual navigation.
+Use universal Google Maps URLs for actual navigation and app handoff. These links open the Google Maps app when available and otherwise fall back to the browser.
 
 ## Suggested component
 
 ```text
 ZurichOrientationPanel
- ├── static map illustration
- ├── 3–4 marker pins
- └── Open in Google Maps link
+ ├── Leaflet/OpenStreetMap map surface
+ ├── geocoded hotel and point-of-interest markers
+ ├── approximate walking-radius overlay
+ └── Open in Google Maps links
 ```
 
-Avoid adding Leaflet / Mapbox / Google Maps embed just for this card.
+Retain visible OpenStreetMap attribution. The Google Maps Embed API is available at no charge, but still requires a Google Cloud project, API key, and billing account. Keep it optional: the current Leaflet surface is better suited to the confirmed walking-radius overlay and POI markers without exposing a client-side Google key.
 
 ---
 
@@ -359,20 +355,17 @@ Use AVIF only if the existing build pipeline and browser support strategy alread
 
 # 12. Package requirements
 
-No Zürich-specific runtime package should be necessary.
-
-Reuse the project stack:
+Reuse the project stack plus the deliberately chosen map runtime:
 
 - React;
 - TypeScript;
 - CSS Modules / custom CSS;
 - Lucide React or existing icon solution;
 - existing theme system;
-- Playwright visual tests.
+- Playwright visual tests;
+- Leaflet with OpenStreetMap tiles and required attribution.
 
-Potentially reuse `d3-geo` only if the orientation map is implemented as a custom geographic SVG.
-
-Do not add a map framework for one panel.
+`d3-geo` remains appropriate for the overview's custom geographic SVG, but is not used to fake street-level detail in this city panel.
 
 ---
 
@@ -463,7 +456,7 @@ Do not proceed to Stoos until the Zürich section looks like the same product as
 4. integrate shared rail strip;
 5. implement attraction cards;
 6. implement read-only city timeline;
-7. create static orientation-map asset;
+7. integrate the Leaflet/OpenStreetMap orientation map with geocoded hotel and POI data;
 8. implement logistics panel;
 9. replace editable planning notes with practical read-only content;
 10. desktop screenshot comparison;
@@ -484,9 +477,9 @@ The Zürich section should be built primarily with:
 - reusable simple card primitives;
 - a shared rail strip;
 - a read-only timeline;
-- a static orientation-map illustration.
+- a real-data Leaflet/OpenStreetMap orientation map with a restrained walking-radius overlay.
 
-It does **not** require a new UI framework or live-map library.
+It does not require a broad UI framework; the focused Leaflet map dependency is intentional because the user needs real street detail and correctly scaled nearby attractions.
 
 The fidelity challenge is mainly:
 

@@ -30,6 +30,14 @@
   --flight-blue-strong: #1d4fc0;
   --rail-green: #1f7a4f;
   --rail-green-strong: #155c3b;
+
+  /* Zürich city/lake chapter */
+  --zurich-accent: #2f6fea;
+  --zurich-water: #b8ddec;
+  --zurich-park: #dcebdc;
+  --map-background: #eef4ef;
+  --map-road: #ffffff;
+  --map-label: #6d8791;
 }
 
 /* ---------------------------------------------------------------- */

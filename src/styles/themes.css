@@ -31,6 +31,13 @@
     --rail-green-soft-bg: #1c3327;
     --rail-green-soft-text: #86d1a6;
 
+    --zurich-accent: #79a5ff;
+    --zurich-water: #315d76;
+    --zurich-park: #263c34;
+    --map-background: #202d2c;
+    --map-road: #526361;
+    --map-label: #b8c8c4;
+
     --swiss-inset-land: #274632;
     --swiss-inset-land-shadow: #1b3324;
     --swiss-inset-neighbor: #232d27;
@@ -75,6 +82,13 @@
 
   --rail-green-soft-bg: #1c3327;
   --rail-green-soft-text: #86d1a6;
+
+  --zurich-accent: #79a5ff;
+  --zurich-water: #315d76;
+  --zurich-park: #263c34;
+  --map-background: #202d2c;
+  --map-road: #526361;
+  --map-label: #b8c8c4;
 
   --swiss-inset-land: #274632;
   --swiss-inset-land-shadow: #1b3324;

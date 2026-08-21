@@ -1,0 +1,30 @@
+.mapShell { overflow: hidden; border: 1px solid var(--surface-border); border-radius: 14px; background: var(--surface-raised); }
+.map { height: 280px; width: 100%; background: #dce9e4; }
+.map :global(.leaflet-container) { z-index: 0; height: 100%; width: 100%; color: var(--text-primary); font-family: var(--font-ui); }
+.map :global(.leaflet-control-zoom) { overflow: hidden; border: 1px solid rgb(28 42 63 / 14%); border-radius: 8px; box-shadow: 0 2px 8px rgb(23 34 53 / 14%); }
+.map :global(.leaflet-control-zoom a) { color: var(--text-primary); background: var(--surface-raised); }
+.map :global(.leaflet-control-zoom a:hover) { color: var(--zurich-accent); background: var(--surface); }
+.map :global(.leaflet-control-attribution) { padding: 2px 5px; color: #53636a; background: rgb(255 255 255 / 82%); font-size: 9px; }
+.poiMarker { display: grid; place-items: center; width: 24px !important; height: 24px !important; margin: -12px 0 0 -12px; border: 3px solid white; border-radius: 50%; background: var(--zurich-accent); box-shadow: 0 2px 7px rgb(20 38 65 / 26%); cursor: pointer; }
+.poiMarker::after { content: ''; width: 7px; height: 7px; border-radius: 50%; background: white; }
+.hotelMarker { background: var(--rail-green); }
+.lakeMarker { background: #1687a1; }
+.map .poiTooltip { padding: 3px 6px; border: 1px solid rgb(28 42 63 / 12%); border-radius: 5px; color: var(--text-primary); background: var(--surface-raised); box-shadow: 0 2px 8px rgb(23 34 53 / 13%); font-size: 10px; font-weight: 650; white-space: nowrap; }
+.map .poiTooltip::before { border-right-color: var(--surface-raised); }
+.map .radiusTooltip { padding: 3px 6px; border: 0; border-radius: 5px; color: var(--text-secondary); background: color-mix(in srgb, var(--surface-raised) 88%, transparent); box-shadow: 0 1px 5px rgb(23 34 53 / 10%); font-size: 9px; font-weight: 650; }
+.map .radiusTooltip::before { border-top-color: var(--surface-raised); }
+.mapActions { padding: 8px 12px 2px; }
+.mapActions a { display: inline-flex; align-items: center; gap: 5px; color: var(--link-color); font-size: .68rem; font-weight: 650; text-decoration: none; }
+.mapActions a:hover { text-decoration: underline; }
+.mapActions svg { width: 12px; height: 12px; flex: none; }
+.poiLinks { display: flex; flex-wrap: wrap; gap: 5px 12px; padding: 6px 12px 11px; }
+.poiLinks a { color: var(--text-secondary); font-size: .63rem; text-decoration: none; }
+.poiLinks a:hover { color: var(--link-color); text-decoration: underline; }
+
+:global([data-theme='dark']) .map :global(.leaflet-tile) { filter: brightness(.7) saturate(.78); }
+:global([data-theme='dark']) .map :global(.leaflet-control-attribution) { color: #c3cfca; background: rgb(18 25 33 / 82%); }
+
+@media (max-width: 620px) {
+  .map { height: 280px; }
+  .poiLinks { gap: 5px 10px; }
+}
