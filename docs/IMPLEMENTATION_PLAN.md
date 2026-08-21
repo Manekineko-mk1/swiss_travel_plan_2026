@@ -2,8 +2,8 @@
 
 ## Project status
 
-- **Status:** Phase 4 — Stoos in progress
-- **Current milestone:** Stoos visual review gate
+- **Status:** Phase 5 — Interlaken–Jungfrau Region in progress
+- **Current milestone:** Interlaken–Jungfrau Region first visual pass
 - **Deployment target:** GitHub Pages / static hosting
 - **Application type:** Single-page, read-only travel microsite
 - **Previous vanilla/self-contained HTML implementation:** Rejected as the production architecture
@@ -490,27 +490,31 @@ The Overview proves that the architecture, CSS, SVG, and asset strategy can reac
 
 ## Phase 4 — Stoos
 
-- [ ] sunrise hero
-- [ ] quick facts
-- [ ] shared rail strip
-- [ ] concrete attraction cards
-- [ ] split-group / read-only day plan
-- [ ] timing-window language
-- [ ] desktop comparison
-- [ ] responsive pass
+- [x] sunrise hero
+- [x] quick facts
+- [x] shared rail strip
+- [x] concrete attraction cards
+- [x] split-group / read-only day plan
+- [x] timing-window language
+- [x] desktop comparison
+- [x] responsive pass
+- [x] user visual approval — August 21, 2026
 
 ---
 
 ## Phase 5 — Interlaken–Jungfrau Region
 
-- [ ] dramatic alpine hero
-- [ ] quick facts
-- [ ] shared rail strip
-- [ ] concrete highlights
-- [ ] weather-flex strategy
-- [ ] pass / rail-experience summary where appropriate
-- [ ] desktop comparison
-- [ ] responsive pass
+- [x] dramatic alpine hero
+- [x] quick facts
+- [x] shared rail strip
+- [x] concrete highlights
+- [x] master-plan-driven dated itinerary with weather-flex mountain days
+- [x] real regional map with clickable Matten and attraction markers
+- [x] Regional orientation before the single Jungfrau Region Itinerary
+- [x] pass / rail-experience summary
+- [ ] desktop comparison against `ui/03_interlaken_jungfrau_approved.png`
+- [x] responsive and dark-theme first pass
+- [ ] user visual approval
 
 ---
 
@@ -686,3 +690,17 @@ The Zürich implementation and its real-data map, accommodation, practical-guida
 - Added the Stoos chapter scaffold with a sunrise hero, alpine quick facts, the shared rail strip, concrete mountain/transport cards, a read-only day-flow timeline, split-group guidance, operations links, and weather-aware decision support.
 - Added locally generated Stoos imagery under `public/images/stoos/` for the hero, Stooshorn, Fronalpstock, Stoosbahn, and chairlift cards.
 - Added Stoos desktop, mobile, and dark Playwright screenshot baselines; the chapter is ready for visual comparison and user review before Interlaken–Jungfrau work.
+
+## Milestone approval: Phase 4
+
+Stoos was visually approved on August 21, 2026. The Phase 4 review gate is closed and Interlaken–Jungfrau Region is now the active Phase 5 milestone.
+
+## Phase 5 implementation notes
+
+- Added the Interlaken–Jungfrau chapter with a dramatic local alpine-and-rail hero, Matten base facts, and the shared Swiss Rail Chapter strip highlighting the current region.
+- Added five local editorial highlight images for Jungfraujoch, Lauterbrunnen, Mürren & Grindelwald First, Lake Brienz & Iseltwald, and Schynige Platte, with Google Maps handoffs.
+- Consolidated the duplicate weather and recommended-plan cards into one Jungfrau Region Itinerary sourced from the approved master plan, with dated Sep 15–19 milestones.
+- Replaced the initial static regional SVG with a real Leaflet/OpenStreetMap regional map centered on Matten, with clickable base and attraction markers plus Google Maps handoffs.
+- Moved Regional orientation before the itinerary and included the Sep 15 arrival, Sep 16–17 weather-flex mountain days, Sep 18 scenic day, and Sep 19 return/split day.
+- Added a compact Half Fare + 4-Day Jungfrau Travel Pass recommendation and three-railway-experiences summary.
+- Added Interlaken–Jungfrau desktop, mobile, dark-theme, and interaction Playwright coverage; first visual pass is ready for comparison and review.

@@ -3,6 +3,7 @@ import { OverviewSection } from '../sections/Overview/OverviewSection';
 import { RouteSection } from '../sections/Route/RouteSection';
 import { ZurichSection } from '../sections/Zurich/ZurichSection';
 import { StoosSection } from '../sections/Stoos/StoosSection';
+import { JungfrauSection } from '../sections/Jungfrau/JungfrauSection';
 
 export function App() {
   return (
@@ -13,6 +14,7 @@ export function App() {
         <RouteSection />
         <ZurichSection />
         <StoosSection />
+        <JungfrauSection />
       </main>
     </div>
   );

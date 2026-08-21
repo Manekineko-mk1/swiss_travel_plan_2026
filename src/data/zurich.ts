@@ -93,21 +93,21 @@ export interface ZurichPlanItem {
 
 export const zurichPlan: readonly ZurichPlanItem[] = [
   {
-    day: 'Day 1',
+    day: 'Day 1 - Sep 12 - Arrival',
     phase: 'Arrival',
     title: 'Arrive in Zürich',
     description: 'Check in, relax, and take an easy evening walk toward the Limmat or Seefeld.',
     timing: 'Afternoon / evening',
   },
   {
-    day: 'Day 2',
+    day: 'Day 2 - Sep 13 - City & lake day',
     phase: 'Explore',
     title: 'City & Lake Day',
     description: 'Keep the day flexible for Old Town, the lakefront, cafés, shopping, and local food.',
     timing: 'Open day',
   },
   {
-    day: 'Day 3',
+    day: 'Day 3 - Sep 14 - Onward to Stoos',
     phase: 'Onward',
     title: 'Depart toward Stoos',
     description: 'Sleep in, have breakfast, and aim to leave Zürich around 12:00–13:00.',

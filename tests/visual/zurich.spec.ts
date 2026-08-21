@@ -22,11 +22,13 @@ test.describe('Zürich section', () => {
 
   test('provides Google Maps handoffs for the hotel area and POIs', async ({ page }) => {
     await page.goto('/#zurich');
+    await expect(page.locator('#zurich').getByText('Day 1 - Sep 12 - Arrival')).toBeVisible();
+    await expect(page.locator('#zurich').getByText('Read-only sample')).toHaveCount(0);
     await expect(page.getByText('≈ 30 min walk')).toBeVisible();
     await expect(page.getByText('Hotel', { exact: true })).toBeVisible();
     const poiLinks = page.locator('#zurich [aria-label="Zürich points of interest"] a');
     await expect(poiLinks).toHaveCount(5);
     await expect(poiLinks.first()).toHaveAttribute('href', /google\.com\/maps\/search\/\?api=1&query=/);
-    await expect(page.getByRole('link', { name: 'Open this area in Google Maps' })).toHaveAttribute('target', '_blank');
+    await expect(page.locator('#zurich').getByRole('link', { name: 'Open this area in Google Maps' })).toHaveAttribute('target', '_blank');
   });
 });

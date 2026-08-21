@@ -84,7 +84,7 @@ export function StoosSection() {
 
       <div className={styles.lowerGrid}>
         <section className={styles.timelinePanel} aria-labelledby="stoos-plan-heading">
-          <div className={styles.panelHeading}><div><p className={styles.kicker}>Read-only day flow</p><h3 id="stoos-plan-heading">Your mountain day in Stoos</h3></div><span className={styles.status}>Flexible target</span></div>
+          <div className={styles.panelHeading}><div><p className={styles.kicker}>Mountain day plan</p><h3 id="stoos-plan-heading">Your mountain day in Stoos</h3></div><span className={styles.status}>Flexible target</span></div>
           <div className={styles.timeline}>
             {stoosTimeline.map((item, index) => {
               const Icon = icons[item.icon];

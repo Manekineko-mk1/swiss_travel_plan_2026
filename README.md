@@ -17,7 +17,8 @@ The production site is hosted on GitHub Pages. Pushes to `main` automatically ru
 - Phase 1 — Overview: approved and complete
 - Phase 2 — Route: approved and complete
 - Phase 3 — Zürich: approved and complete
-- Phase 4 — Stoos: in progress; pending visual review
+- Phase 4 — Stoos: approved and complete
+- Phase 5 — Interlaken–Jungfrau Region: first implementation pass; pending visual review
 - GitHub Pages: live with automatic deployment
 
 See the [implementation tracker](docs/IMPLEMENTATION_TRACKER.md) for the detailed phase checklist.

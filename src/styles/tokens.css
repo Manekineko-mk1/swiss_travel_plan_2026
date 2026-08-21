@@ -45,6 +45,20 @@
   --stoos-sunrise: #e7a24b;
   --stoos-surface-tint: #f5f8f2;
   --stoos-hero-overlay: rgba(255, 250, 240, 0.9);
+
+  /* Interlaken–Jungfrau alpine chapter */
+  --jungfrau-accent: #287b61;
+  --jungfrau-accent-soft: #e3f1eb;
+  --jungfrau-alpine-blue: #2c6fa5;
+  --jungfrau-rail: #347e70;
+  --jungfrau-surface-tint: #f3f8f5;
+  --jungfrau-hero-overlay: rgba(7, 28, 47, 0.82);
+  --jungfrau-map-start: #edf5ed;
+  --jungfrau-map-end: #d8e8e0;
+  --jungfrau-map-ridge: #bfd8c5;
+  --jungfrau-map-ridge-soft: #cce0ca;
+  --jungfrau-lake: #8bcad3;
+  --jungfrau-map-label: #5c7775;
 }
 
 /* ---------------------------------------------------------------- */

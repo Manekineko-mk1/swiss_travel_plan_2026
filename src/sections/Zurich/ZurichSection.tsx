@@ -43,7 +43,6 @@ export function ZurichSection() {
           <h2 id="zurich-heading">Zürich</h2>
           <p className={styles.heroMeta}>2 nights <span>·</span> city arrival and lakefront start</p>
           <p className={styles.heroDescription}>Switzerland’s gateway city blends medieval charm with modern culture along the Limmat and Lake Zürich.</p>
-          <span className={styles.readOnly}><CheckCircle2 size={14} /> Read-only travel guide</span>
         </div>
       </header>
 
@@ -67,9 +66,9 @@ export function ZurichSection() {
 
       <div className={styles.lowerGrid}>
         <section className={styles.planPanel} aria-labelledby="zurich-plan-heading">
-          <div className={styles.panelHeading}><div><p className={styles.kicker}>Read-only sample</p><h3 id="zurich-plan-heading">Recommended plan</h3></div><span className={styles.status}>Not finalized yet</span></div>
+          <div className={styles.panelHeading}><div><p className={styles.kicker}>City itinerary</p><h3 id="zurich-plan-heading">Recommended plan</h3></div><span className={styles.status}>Not finalized yet</span></div>
           <div className={styles.planList}>
-            {zurichPlan.map((item, index) => <article className={styles.planItem} key={item.day}><div className={styles.planMarker}><span>{index + 1}</span>{index < zurichPlan.length - 1 && <i />}</div><div className={styles.planCopy}><div className={styles.planMeta}><b>{item.day}</b><span>{item.phase}</span></div><h4>{item.title}</h4><p>{item.description}</p><small><Clock3 size={12} /> {item.timing}</small></div></article>)}
+            {zurichPlan.map((item, index) => <article className={styles.planItem} key={item.day}><div className={styles.planMarker}><span>{index + 1}</span>{index < zurichPlan.length - 1 && <i />}</div><div className={styles.planCopy}><div className={styles.planMeta}><b>{item.day}</b></div><h4>{item.title}</h4><p>{item.description}</p><small><Clock3 size={12} /> {item.timing}</small></div></article>)}
           </div>
           <div className={styles.planFoot}><MapPin size={15} /> Timing stays flexible around energy, weather, and the actual accommodation checkout.</div>
         </section>

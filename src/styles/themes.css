@@ -44,6 +44,19 @@
     --stoos-surface-tint: #202d2a;
     --stoos-hero-overlay: rgba(14, 22, 24, 0.86);
 
+    --jungfrau-accent: #8bd1b1;
+    --jungfrau-accent-soft: #1d382e;
+    --jungfrau-alpine-blue: #8fbef0;
+    --jungfrau-rail: #79bfa6;
+    --jungfrau-surface-tint: #1c2b2a;
+    --jungfrau-hero-overlay: rgba(6, 18, 28, 0.86);
+    --jungfrau-map-start: #1e302d;
+    --jungfrau-map-end: #243d36;
+    --jungfrau-map-ridge: #355247;
+    --jungfrau-map-ridge-soft: #2e473d;
+    --jungfrau-lake: #3f8190;
+    --jungfrau-map-label: #b6cdc4;
+
     --swiss-inset-land: #274632;
     --swiss-inset-land-shadow: #1b3324;
     --swiss-inset-neighbor: #232d27;
@@ -101,6 +114,19 @@
   --stoos-sunrise: #f0b86b;
   --stoos-surface-tint: #202d2a;
   --stoos-hero-overlay: rgba(14, 22, 24, 0.86);
+
+  --jungfrau-accent: #8bd1b1;
+  --jungfrau-accent-soft: #1d382e;
+  --jungfrau-alpine-blue: #8fbef0;
+  --jungfrau-rail: #79bfa6;
+  --jungfrau-surface-tint: #1c2b2a;
+  --jungfrau-hero-overlay: rgba(6, 18, 28, 0.86);
+  --jungfrau-map-start: #1e302d;
+  --jungfrau-map-end: #243d36;
+  --jungfrau-map-ridge: #355247;
+  --jungfrau-map-ridge-soft: #2e473d;
+  --jungfrau-lake: #3f8190;
+  --jungfrau-map-label: #b6cdc4;
 
   --swiss-inset-land: #274632;
   --swiss-inset-land-shadow: #1b3324;

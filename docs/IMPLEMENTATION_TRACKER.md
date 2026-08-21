@@ -23,15 +23,15 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 | 1 | Design foundation + **Overview** fidelity proof | ✅ Approved August 16, 2026 |
 | 2 | Route | ✅ Approved August 17, 2026 |
 | 3 | Zürich | ✅ Approved |
-| 4 | Stoos | 🔄 In progress |
-| 5 | Interlaken–Jungfrau Region | ⏭️ |
+| 4 | Stoos | ✅ Approved |
+| 5 | Interlaken–Jungfrau Region | 🔄 In progress |
 | 6 | Whole-page integration | ⏭️ |
 | 7 | Dark theme | ⏭️ |
 | 8 | Deployment | ⏭️ |
 
-**Current milestone:** Stoos visual review gate (`ui/02_stoos_approved.png`).
+**Current milestone:** Interlaken–Jungfrau Region first visual pass (`ui/03_interlaken_jungfrau_approved.png`).
 
-**Scope guardrail:** Phases 1–3 are approved. Complete and review Stoos before starting Interlaken–Jungfrau Region.
+**Scope guardrail:** Phases 1–4 are approved. Complete and review Interlaken–Jungfrau Region before whole-page integration.
 
 ---
 
@@ -40,8 +40,8 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 1. ✅ Overview
 2. ✅ Route
 3. ✅ Zürich
-4. 🔄 Stoos — visual review
-5. ⬜ Interlaken–Jungfrau Region
+4. ✅ Stoos — approved
+5. 🔄 Interlaken–Jungfrau Region — first implementation pass
 6. ⬜ Mobile pass
 7. ⬜ Dark-theme pass
 
@@ -125,7 +125,7 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 
 ---
 
-## Phase 4 — Stoos 🔄 In progress
+## Phase 4 — Stoos ✅ Approved
 
 - ✅ Sunrise hero
 - ✅ Quick facts
@@ -134,22 +134,25 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 - ✅ Split-group / read-only day plan (Jesse solo hike option vs. family chairlift)
 - ✅ Timing-window language (targets, not fake precision)
 - ✅ Desktop/mobile/dark Playwright baselines
-- 🔄 Desktop comparison vs. `ui/02_stoos_approved.png`
+- ✅ Desktop comparison vs. `ui/02_stoos_approved.png`
 - ✅ Responsive pass
-- ⬜ User visual approval
+- ✅ User visual approval — August 21, 2026
 
 ---
 
-## Phase 5 — Interlaken–Jungfrau Region ⏭️
+## Phase 5 — Interlaken–Jungfrau Region 🔄 In progress
 
-- ⬜ Dramatic alpine hero
-- ⬜ Quick facts (base: Matten bei Interlaken)
-- ⬜ Shared rail strip
-- ⬜ Concrete highlights (Jungfraujoch, Lauterbrunnen, Mürren, Grindelwald First, Lake Brienz & Iseltwald, Schynige Platte)
-- ⬜ Weather-flex strategy presentation
-- ⬜ Rail-pass / three-railway-experiences summary
-- ⬜ Desktop comparison vs. `ui/03_interlaken_jungfrau_approved.png`
-- ⬜ Responsive pass
+- ✅ Dramatic alpine hero with local generated image
+- ✅ Quick facts (base: Matten bei Interlaken)
+- ✅ Shared rail strip with Interlaken highlighted
+- ✅ Concrete highlight gallery (Jungfraujoch, Lauterbrunnen, Mürren & Grindelwald First, Lake Brienz & Iseltwald, Schynige Platte)
+- ✅ Master-plan-driven Jungfrau Region itinerary with dated Sep 15–19 milestones
+- ✅ Real Leaflet/OpenStreetMap regional map with clickable Matten and attraction markers
+- ✅ Regional orientation map moved before the single dated itinerary for clearer planning
+- ✅ Rail-pass / three-railway-experiences summary
+- 🔄 Desktop comparison vs. `ui/03_interlaken_jungfrau_approved.png`
+- ✅ Responsive and dark-theme first pass
+- ⬜ User visual approval
 
 ---
 

@@ -12,7 +12,6 @@
 .heroMeta { margin: 12px 0 0; color: var(--text-primary); font-size: 1rem; font-weight: 650; }
 .heroMeta span { color: var(--zurich-accent); padding: 0 4px; }
 .heroDescription { max-width: 320px; margin: 15px 0 0; color: var(--text-secondary); font-size: .86rem; line-height: 1.55; }
-.readOnly { display: inline-flex; align-items: center; gap: 6px; margin-top: 18px; padding: 7px 11px; border: 1px solid color-mix(in srgb, var(--zurich-accent) 24%, var(--surface-border)); border-radius: var(--radius-pill); color: var(--zurich-accent); background: color-mix(in srgb, var(--surface) 80%, transparent); font-size: .68rem; font-weight: 650; }
 .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
 .fact { display: grid; grid-template-columns: 42px 1fr; align-items: center; gap: 11px; min-height: 92px; padding: 14px 17px; border: 1px solid var(--surface-border); border-radius: 14px; background: var(--surface-raised); box-shadow: var(--shadow-soft); }
 .factIcon { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid color-mix(in srgb, var(--zurich-accent) 15%, var(--surface-border)); border-radius: 50%; color: var(--zurich-accent); background: color-mix(in srgb, var(--zurich-water) 18%, var(--surface-raised)); }
