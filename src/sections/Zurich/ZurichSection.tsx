@@ -14,6 +14,7 @@ import {
 import { SwissRailStrip } from '../../components/SwissRailStrip/SwissRailStrip';
 import { ZurichOrientationMap } from '../../graphics/ZurichOrientationMap';
 import { zurichAccommodation, zurichAttractions, zurichPlan, zurichPracticalTips, zurichQuickFacts, type ZurichIconKey } from '../../data/zurich';
+import { assetUrl } from '../../utils/assetUrl';
 import styles from './ZurichSection.module.css';
 
 const icons: Record<ZurichIconKey, typeof CalendarDays> = {
@@ -35,7 +36,7 @@ export function ZurichSection() {
       </nav>
 
       <header className={styles.hero}>
-        <img src="/images/zurich/hero.webp" alt="Zürich waterfront, historic churches, and Lake Zürich in morning light" />
+        <img src={assetUrl('images/zurich/hero.webp')} alt="Zürich waterfront, historic churches, and Lake Zürich in morning light" />
         <div className={styles.heroOverlay} />
         <div className={styles.heroCopy}>
           <p className={styles.kicker}>City chapter · Sep 12–14</p>

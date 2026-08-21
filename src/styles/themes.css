@@ -38,6 +38,12 @@
     --map-road: #526361;
     --map-label: #b8c8c4;
 
+    --stoos-accent: #79c39b;
+    --stoos-accent-soft: #1e342a;
+    --stoos-sunrise: #f0b86b;
+    --stoos-surface-tint: #202d2a;
+    --stoos-hero-overlay: rgba(14, 22, 24, 0.86);
+
     --swiss-inset-land: #274632;
     --swiss-inset-land-shadow: #1b3324;
     --swiss-inset-neighbor: #232d27;
@@ -89,6 +95,12 @@
   --map-background: #202d2c;
   --map-road: #526361;
   --map-label: #b8c8c4;
+
+  --stoos-accent: #79c39b;
+  --stoos-accent-soft: #1e342a;
+  --stoos-sunrise: #f0b86b;
+  --stoos-surface-tint: #202d2a;
+  --stoos-hero-overlay: rgba(14, 22, 24, 0.86);
 
   --swiss-inset-land: #274632;
   --swiss-inset-land-shadow: #1b3324;

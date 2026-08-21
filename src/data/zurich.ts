@@ -1,3 +1,5 @@
+import { assetUrl } from '../utils/assetUrl';
+
 export type ZurichIconKey = 'calendar' | 'star' | 'train' | 'gauge' | 'landmark' | 'lake' | 'shopping' | 'food';
 
 export interface ZurichQuickFact {
@@ -54,28 +56,28 @@ export const zurichAttractions: readonly ZurichAttraction[] = [
   {
     title: 'Old Town (Altstadt)',
     description: 'Wander cobblestone lanes, find hidden courtyards, and visit the Grossmünster area.',
-    image: '/images/zurich/old-town.webp',
+    image: assetUrl('images/zurich/old-town.webp'),
     alt: 'Cobblestone Zürich Old Town lane with a historic clock tower',
     icon: 'landmark',
   },
   {
     title: 'Lake Zürich & Seefeld',
     description: 'Lakeside promenades, boat cruises, and peaceful views of the Alps on clear days.',
-    image: '/images/zurich/lake-seefeld.webp',
+    image: assetUrl('images/zurich/lake-seefeld.webp'),
     alt: 'Lake Zürich promenade with covered boats and distant Alpine hills',
     icon: 'lake',
   },
   {
     title: 'Bahnhofstrasse',
     description: 'An elegant shopping street, lined with cafés, trees, and historic façades.',
-    image: '/images/zurich/bahnhofstrasse.webp',
+    image: assetUrl('images/zurich/bahnhofstrasse.webp'),
     alt: 'Tree-lined Bahnhofstrasse looking toward Lake Zürich',
     icon: 'shopping',
   },
   {
     title: 'Zürcher Geschnetzeltes',
     description: 'Make room for a traditional Zürich plate with rösti during the city day.',
-    image: '/images/zurich/zurich-food.webp',
+    image: assetUrl('images/zurich/zurich-food.webp'),
     alt: 'Traditional Zürich veal and rösti served beside Lake Zürich',
     icon: 'food',
   },

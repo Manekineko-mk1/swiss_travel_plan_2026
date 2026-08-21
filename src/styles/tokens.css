@@ -38,6 +38,13 @@
   --map-background: #eef4ef;
   --map-road: #ffffff;
   --map-label: #6d8791;
+
+  /* Stoos alpine chapter */
+  --stoos-accent: #287a5a;
+  --stoos-accent-soft: #e2f1e8;
+  --stoos-sunrise: #e7a24b;
+  --stoos-surface-tint: #f5f8f2;
+  --stoos-hero-overlay: rgba(255, 250, 240, 0.9);
 }
 
 /* ---------------------------------------------------------------- */

@@ -2,8 +2,8 @@
 
 ## Project status
 
-- **Status:** Phase 3 — Zürich in progress
-- **Current milestone:** Zürich visual review gate
+- **Status:** Phase 4 — Stoos in progress
+- **Current milestone:** Stoos visual review gate
 - **Deployment target:** GitHub Pages / static hosting
 - **Application type:** Single-page, read-only travel microsite
 - **Previous vanilla/self-contained HTML implementation:** Rejected as the production architecture
@@ -664,7 +664,7 @@ Accepted deviations remain the user-requested removal of the sustainability stri
 
 ## Milestone approval: Phase 2
 
-The Route implementation and its iterative alignment, typography, spacing, rail-line, flight-detail, responsive, and dark-theme refinements were approved on August 17, 2026. The Phase 2 review gate is closed. Zürich is now the active Phase 3 milestone and is awaiting visual approval.
+The Route implementation and its iterative alignment, typography, spacing, rail-line, flight-detail, responsive, and dark-theme refinements were approved on August 17, 2026. The Phase 2 review gate is closed. Zürich is now approved and Stoos is the active Phase 4 milestone.
 
 ## Phase 3 implementation notes
 
@@ -672,7 +672,17 @@ The Route implementation and its iterative alignment, typography, spacing, rail-
 - Added a reusable `SwissRailStrip` for the Zürich chapter with a highlighted current stop and internal anchors for the future Stoos and Jungfrau sections.
 - Added local Zürich imagery under `public/images/zurich/` as optimized WebP assets: waterfront hero, Old Town, Lake Zürich/Seefeld, Bahnhofstrasse, and traditional food.
 - Replaced the mock's save/customize/ideas affordances with read-only content and explicit `Not finalized yet` timing treatment.
-- Added desktop, mobile, and dark Zürich Playwright screenshot baselines. The section is implemented and awaiting user visual approval before Stoos.
+- Added desktop, mobile, and dark Zürich Playwright screenshot baselines. The section was approved before Stoos work began.
 - Tightened the attraction cards by removing the partially covered photo badges, removed the inactive orientation arrow, and added the confirmed Executive 2BR flat / Mainau 9 address to both the map panel and master plan.
 - Replaced generic practical copy with three short-stay essentials: ZVV city-ticket guidance, an approximate 30-minute walking radius from Mainau 9, and a Zürich food / lakefront suggestion grounded in current official Zürich and ZVV guidance.
 - Replaced the hand-authored SVG orientation map with a real Leaflet/OpenStreetMap map using geocoded hotel and point-of-interest coordinates, zoom controls, tiles, attribution, and an approximate 30-minute walking radius. Google Maps URLs remain the navigation handoff; the no-charge Google Maps Embed API remains optional because it still requires a project API key and billing account and does not support this overlay treatment as cleanly.
+
+## Milestone approval: Phase 3
+
+The Zürich implementation and its real-data map, accommodation, practical-guidance, responsive, and dark-theme refinements were approved on August 21, 2026. The Phase 3 review gate is closed. Stoos is now the active Phase 4 milestone.
+
+## Phase 4 implementation notes
+
+- Added the Stoos chapter scaffold with a sunrise hero, alpine quick facts, the shared rail strip, concrete mountain/transport cards, a read-only day-flow timeline, split-group guidance, operations links, and weather-aware decision support.
+- Added locally generated Stoos imagery under `public/images/stoos/` for the hero, Stooshorn, Fronalpstock, Stoosbahn, and chairlift cards.
+- Added Stoos desktop, mobile, and dark Playwright screenshot baselines; the chapter is ready for visual comparison and user review before Interlaken–Jungfrau work.

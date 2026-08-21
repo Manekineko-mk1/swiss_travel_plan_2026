@@ -22,16 +22,16 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 | 0 | Repository bootstrap | ✅ |
 | 1 | Design foundation + **Overview** fidelity proof | ✅ Approved August 16, 2026 |
 | 2 | Route | ✅ Approved August 17, 2026 |
-| 3 | Zürich | 🔄 In progress — visual review |
-| 4 | Stoos | ⏭️ |
+| 3 | Zürich | ✅ Approved |
+| 4 | Stoos | 🔄 In progress |
 | 5 | Interlaken–Jungfrau Region | ⏭️ |
 | 6 | Whole-page integration | ⏭️ |
 | 7 | Dark theme | ⏭️ |
 | 8 | Deployment | ⏭️ |
 
-**Current milestone:** Zürich visual review gate (`ui/01_zurich_approved.png`).
+**Current milestone:** Stoos visual review gate (`ui/02_stoos_approved.png`).
 
-**Scope guardrail:** Phases 1 and 2 are approved. Complete and review Zürich before starting Stoos.
+**Scope guardrail:** Phases 1–3 are approved. Complete and review Stoos before starting Interlaken–Jungfrau Region.
 
 ---
 
@@ -39,8 +39,8 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 
 1. ✅ Overview
 2. ✅ Route
-3. 🔄 Zürich — visual review
-4. ⬜ Stoos
+3. ✅ Zürich
+4. 🔄 Stoos — visual review
 5. ⬜ Interlaken–Jungfrau Region
 6. ⬜ Mobile pass
 7. ⬜ Dark-theme pass
@@ -106,7 +106,7 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 
 ---
 
-## Phase 3 — Zürich 🔄 In progress
+## Phase 3 — Zürich ✅
 
 - ✅ Zürich hero with local editorial waterfront asset
 - ✅ Quick facts
@@ -119,20 +119,24 @@ Quick-glance execution tracker derived from [`IMPLEMENTATION_PLAN.md`](IMPLEMENT
 - ✅ Zürich refinement pass: confirmed Mainau 9 accommodation, practical transport/food guidance, and approximate 30-minute hotel walking radius
 - ✅ Real Leaflet/OpenStreetMap map with geocoded hotel and point-of-interest coordinates
 - ✅ Google Maps handoffs for the hotel area and named points of interest
-- ⬜ User visual approval
+- ✅ User visual approval — August 21, 2026
+
+**Exit criteria:** Dedicated Zürich chapter, approved visual composition, refined real-data map, practical guidance, and responsive/dark-theme coverage. **Met and approved August 21, 2026.**
 
 ---
 
-## Phase 4 — Stoos ⏭️
+## Phase 4 — Stoos 🔄 In progress
 
-- ⬜ Sunrise hero
-- ⬜ Quick facts
-- ⬜ Shared rail strip
-- ⬜ Concrete attraction cards (Stooshorn Sunrise, Fronalpstock Ridge, Stoosbahn Funicular, Stoos–Fronalpstock Chairlift)
-- ⬜ Split-group / read-only day plan (Jesse solo hike option vs. family chairlift)
-- ⬜ Timing-window language (targets, not fake precision)
-- ⬜ Desktop comparison vs. `ui/02_stoos_approved.png`
-- ⬜ Responsive pass
+- ✅ Sunrise hero
+- ✅ Quick facts
+- ✅ Shared rail strip
+- ✅ Concrete attraction cards (Stooshorn Sunrise, Fronalpstock Ridge, Stoosbahn Funicular, Stoos–Fronalpstock Chairlift)
+- ✅ Split-group / read-only day plan (Jesse solo hike option vs. family chairlift)
+- ✅ Timing-window language (targets, not fake precision)
+- ✅ Desktop/mobile/dark Playwright baselines
+- 🔄 Desktop comparison vs. `ui/02_stoos_approved.png`
+- ✅ Responsive pass
+- ⬜ User visual approval
 
 ---
 
